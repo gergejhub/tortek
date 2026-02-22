@@ -19,10 +19,7 @@
         <div class="subtitle">Összeadás • Kivonás • Magyarázat</div>
       </div>
     </div>
-
-    <button id="btnMenu" class="icon-btn" aria-label="Menü">
-      <span class="icon">☰</span>
-    </button>
+    <button id="btnMenu" class="icon-btn" aria-label="Menü"><span class="icon">☰</span></button>
   </header>
 
   <main class="container">
@@ -31,23 +28,19 @@
 
       <div class="card">
         <h2>Válassz módot</h2>
-
         <div class="mode-grid">
           <button class="mode" data-mode="practice">
             <div class="mode-title">Gyakorlás</div>
             <div class="mode-desc">Szintenként halad, magyarázattal (1 → 2 → 3).</div>
           </button>
-
           <button class="mode" data-mode="challenge">
             <div class="mode-title">Kihívás (Idő)</div>
             <div class="mode-desc">60 mp — mennyi megy hibátlanul?</div>
           </button>
-
           <button class="mode" data-mode="test">
             <div class="mode-title">Mini-dolgozat</div>
             <div class="mode-desc">10 feladat, vegyesen, pontozással.</div>
           </button>
-
           <button class="mode" data-mode="coach">
             <div class="mode-title">Tanár‑mód</div>
             <div class="mode-desc">Mindig megmutatja a logikát lépésről lépésre.</div>
@@ -57,23 +50,13 @@
         <div class="divider"></div>
 
         <div class="row">
-          <div class="pill">
-            <div class="pill-label">Eddigi pont</div>
-            <div id="homeScore" class="pill-value">0</div>
-          </div>
-          <div class="pill">
-            <div class="pill-label">Sorozat (streak)</div>
-            <div id="homeStreak" class="pill-value">0</div>
-          </div>
-          <div class="pill">
-            <div class="pill-label">Megoldott</div>
-            <div id="homeSolved" class="pill-value">0</div>
-          </div>
+          <div class="pill"><div class="pill-label">Eddigi pont</div><div id="homeScore" class="pill-value">0</div></div>
+          <div class="pill"><div class="pill-label">Sorozat (streak)</div><div id="homeStreak" class="pill-value">0</div></div>
+          <div class="pill"><div class="pill-label">Megoldott</div><div id="homeSolved" class="pill-value">0</div></div>
         </div>
 
         <p class="muted small">
-          Tipp: Ha a válasz vegyes tört, beírhatod így is: <b>1 3/4</b> (szóközzel).
-          Ha csak törtet írsz: <b>7/4</b> — az is jó, ha ugyanazt jelenti. ✅
+          Tipp: Vegyes törtet írhatsz így is: <b>1 3/4</b> (szóközzel). Vagy simán: <b>7/4</b>. ✅
         </p>
       </div>
 
@@ -81,7 +64,7 @@
         <h2>Mitől „nem ismétlődik”?</h2>
         <p>
           A feladatok előre összeállított, <b>200 darabos</b> készletből jönnek, és egy körön belül <b>egyet sem kapsz kétszer</b>.
-          Ha elfogynak, a program új „paklit” kever (de akkor is úgy, hogy egy friss kör induljon).
+          Ha elfogynak, a program új „paklit” kever (friss kör indul).
         </p>
         <p class="muted small">Az app offline is működik (PWA): telepíthető kezdőképernyőre.</p>
       </div>
@@ -90,29 +73,13 @@
     <section id="screenGame" class="screen" aria-labelledby="gameTitle">
       <div class="hud">
         <div class="hud-left">
-          <div class="chip" title="Szint / mód">
-            <span class="chip-label">Mód</span>
-            <span id="hudMode" class="chip-value">—</span>
-          </div>
-          <div class="chip" title="Feladat sorszáma">
-            <span class="chip-label">Feladat</span>
-            <span id="hudIndex" class="chip-value">1/10</span>
-          </div>
+          <div class="chip"><span class="chip-label">Mód</span><span id="hudMode" class="chip-value">—</span></div>
+          <div class="chip"><span class="chip-label">Feladat</span><span id="hudIndex" class="chip-value">1/10</span></div>
         </div>
-
         <div class="hud-right">
-          <div class="chip" title="Pont">
-            <span class="chip-label">Pont</span>
-            <span id="hudScore" class="chip-value">0</span>
-          </div>
-          <div class="chip" title="Sorozat">
-            <span class="chip-label">Streak</span>
-            <span id="hudStreak" class="chip-value">0</span>
-          </div>
-          <div class="chip" id="timerChip" hidden>
-            <span class="chip-label">Idő</span>
-            <span id="hudTimer" class="chip-value">60</span>
-          </div>
+          <div class="chip"><span class="chip-label">Pont</span><span id="hudScore" class="chip-value">0</span></div>
+          <div class="chip"><span class="chip-label">Streak</span><span id="hudStreak" class="chip-value">0</span></div>
+          <div class="chip" id="timerChip" hidden><span class="chip-label">Idő</span><span id="hudTimer" class="chip-value">60</span></div>
         </div>
       </div>
 
@@ -160,22 +127,10 @@
 
       <div class="card">
         <div class="result-grid">
-          <div class="metric">
-            <div class="metric-label">Pont</div>
-            <div id="resScore" class="metric-value">0</div>
-          </div>
-          <div class="metric">
-            <div class="metric-label">Helyes</div>
-            <div id="resCorrect" class="metric-value">0</div>
-          </div>
-          <div class="metric">
-            <div class="metric-label">Hibás</div>
-            <div id="resWrong" class="metric-value">0</div>
-          </div>
-          <div class="metric">
-            <div class="metric-label">Streak max</div>
-            <div id="resBestStreak" class="metric-value">0</div>
-          </div>
+          <div class="metric"><div class="metric-label">Pont</div><div id="resScore" class="metric-value">0</div></div>
+          <div class="metric"><div class="metric-label">Helyes</div><div id="resCorrect" class="metric-value">0</div></div>
+          <div class="metric"><div class="metric-label">Hibás</div><div id="resWrong" class="metric-value">0</div></div>
+          <div class="metric"><div class="metric-label">Streak max</div><div id="resBestStreak" class="metric-value">0</div></div>
         </div>
 
         <div id="resComment" class="res-comment"></div>
@@ -213,14 +168,8 @@
 
         <div class="card tight">
           <h3>Hang</h3>
-          <label class="toggle">
-            <input id="toggleSound" type="checkbox" />
-            <span>Apró hangok (helyes/hibás)</span>
-          </label>
-          <label class="toggle">
-            <input id="toggleHaptics" type="checkbox" />
-            <span>Rezgés (ha támogatott)</span>
-          </label>
+          <label class="toggle"><input id="toggleSound" type="checkbox" /><span>Apró hangok (helyes/hibás)</span></label>
+          <label class="toggle"><input id="toggleHaptics" type="checkbox" /><span>Rezgés (ha támogatott)</span></label>
         </div>
 
         <div class="card tight">

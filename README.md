@@ -26,3 +26,7 @@ A `fetch` miatt kell egy statikus szerver (ne `file://`):
 - `styles.css` — dizájn
 - `app.js` — logika (szint-automata itt van)
 - `data/problems.json` — feladatbank (200 db)
+
+
+## Fix
+- A magyarázatok most már HTML-ként jelennek meg (nincs `**` jelzés a szövegben).
