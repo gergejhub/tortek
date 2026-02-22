@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="hu">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#5b2cff" />
+  <title>Törtek: Összeadás & Kivonás — VillámEdző</title>
+  <meta name="description" content="Mobilbarát, játékos törtedző 5.-eseknek. Összeadás és kivonás, részletes magyarázatokkal — ismétlődés nélkül." />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" href="icons/icon-192.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo" aria-hidden="true">⅟</div>
+      <div class="brand-text">
+        <div class="title">VillámEdző: Törtek</div>
+        <div class="subtitle">Összeadás • Kivonás • Magyarázat</div>
+      </div>
+    </div>
+
+    <button id="btnMenu" class="icon-btn" aria-label="Menü">
+      <span class="icon">☰</span>
+    </button>
+  </header>
+
+  <main class="container">
+    <section id="screenHome" class="screen active" aria-labelledby="homeTitle">
+      <h1 id="homeTitle">Készülj a dolgozatra — rutinosan, de nem rutinból! 🧠✨</h1>
+
+      <div class="card">
+        <h2>Válassz módot</h2>
+
+        <div class="mode-grid">
+          <button class="mode" data-mode="practice">
+            <div class="mode-title">Gyakorlás</div>
+            <div class="mode-desc">Szintenként halad, magyarázattal.</div>
+          </button>
+
+          <button class="mode" data-mode="challenge">
+            <div class="mode-title">Kihívás (Idő)</div>
+            <div class="mode-desc">60 mp — mennyi megy hibátlanul?</div>
+          </button>
+
+          <button class="mode" data-mode="test">
+            <div class="mode-title">Mini-dolgozat</div>
+            <div class="mode-desc">10 feladat, vegyesen, pontozással.</div>
+          </button>
+
+          <button class="mode" data-mode="coach">
+            <div class="mode-title">Tanár‑mód</div>
+            <div class="mode-desc">Mindig megmutatja a logikát lépésről lépésre.</div>
+          </button>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="row">
+          <div class="pill">
+            <div class="pill-label">Eddigi pont</div>
+            <div id="homeScore" class="pill-value">0</div>
+          </div>
+          <div class="pill">
+            <div class="pill-label">Sorozat (streak)</div>
+            <div id="homeStreak" class="pill-value">0</div>
+          </div>
+          <div class="pill">
+            <div class="pill-label">Megoldott</div>
+            <div id="homeSolved" class="pill-value">0</div>
+          </div>
+        </div>
+
+        <p class="muted small">
+          Tipp: Ha a válasz vegyes tört, beírhatod így is: <b>1 3/4</b> (szóközzel).
+          Ha csak törtet írsz: <b>7/4</b> — az is jó, ha ugyanazt jelenti. ✅
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>Mitől „nem ismétlődik”?</h2>
+        <p>
+          A feladatok előre összeállított, <b>120 darabos</b> készletből jönnek, és egy körön belül <b>egyet sem kapsz kétszer</b>.
+          Ha elfogynak, a program új „paklit” kever (de akkor is úgy, hogy egy friss kör induljon).
+        </p>
+        <p class="muted small">Az app offline is működik (PWA): telepíthető kezdőképernyőre.</p>
+      </div>
+    </section>
+
+    <section id="screenGame" class="screen" aria-labelledby="gameTitle">
+      <div class="hud">
+        <div class="hud-left">
+          <div class="chip" title="Szint / mód">
+            <span class="chip-label">Mód</span>
+            <span id="hudMode" class="chip-value">—</span>
+          </div>
+          <div class="chip" title="Feladat sorszáma">
+            <span class="chip-label">Feladat</span>
+            <span id="hudIndex" class="chip-value">1/10</span>
+          </div>
+        </div>
+
+        <div class="hud-right">
+          <div class="chip" title="Pont">
+            <span class="chip-label">Pont</span>
+            <span id="hudScore" class="chip-value">0</span>
+          </div>
+          <div class="chip" title="Sorozat">
+            <span class="chip-label">Streak</span>
+            <span id="hudStreak" class="chip-value">0</span>
+          </div>
+          <div class="chip" id="timerChip" hidden>
+            <span class="chip-label">Idő</span>
+            <span id="hudTimer" class="chip-value">60</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="card big">
+        <h2 id="gameTitle" class="visually-hidden">Feladat</h2>
+
+        <div class="problem">
+          <div class="problem-badge" id="problemLevel">SZINT 1</div>
+          <div class="problem-text" id="problemText">—</div>
+          <div class="problem-help" id="problemHint">Tipp: közös nevező…</div>
+        </div>
+
+        <form id="answerForm" autocomplete="off" novalidate>
+          <label class="field">
+            <span class="field-label">Írd be a választ</span>
+            <input id="answerInput" inputmode="text" placeholder="pl. 5/6 vagy 1 1/3" />
+          </label>
+
+          <div class="btn-row">
+            <button type="submit" class="btn primary" id="btnCheck">Ellenőrzés</button>
+            <button type="button" class="btn ghost" id="btnExplain">Magyarázat</button>
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn" id="btnSkip">Következő</button>
+            <button type="button" class="btn danger" id="btnEnd">Befejezés</button>
+          </div>
+
+          <div id="feedback" class="feedback" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+
+      <div class="card">
+        <h2>Gyors emlékeztető</h2>
+        <ul class="list">
+          <li><b>Azonos nevező:</b> a nevező marad, csak a számlálókkal számolsz.</li>
+          <li><b>Különböző nevező:</b> keresd a <b>K.K.N.</b>-t, és alakítsd mindkettőt arra.</li>
+          <li><b>Egyszerűsítés:</b> ha van közös osztó, oszd le mindkettőt.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="screenResult" class="screen" aria-labelledby="resultTitle">
+      <h1 id="resultTitle">Eredmény</h1>
+
+      <div class="card">
+        <div class="result-grid">
+          <div class="metric">
+            <div class="metric-label">Pont</div>
+            <div id="resScore" class="metric-value">0</div>
+          </div>
+          <div class="metric">
+            <div class="metric-label">Helyes</div>
+            <div id="resCorrect" class="metric-value">0</div>
+          </div>
+          <div class="metric">
+            <div class="metric-label">Hibás</div>
+            <div id="resWrong" class="metric-value">0</div>
+          </div>
+          <div class="metric">
+            <div class="metric-label">Streak max</div>
+            <div id="resBestStreak" class="metric-value">0</div>
+          </div>
+        </div>
+
+        <div id="resComment" class="res-comment"></div>
+
+        <div class="btn-row">
+          <button class="btn primary" id="btnPlayAgain">Új kör</button>
+          <button class="btn" id="btnBackHome">Vissza</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Hibák listája (ha volt)</h2>
+        <div id="mistakes" class="mistakes"></div>
+      </div>
+    </section>
+  </main>
+
+  <aside id="drawer" class="drawer" aria-hidden="true">
+    <div class="drawer-panel">
+      <div class="drawer-head">
+        <div class="drawer-title">Beállítások & infó</div>
+        <button id="btnCloseDrawer" class="icon-btn" aria-label="Bezárás">✕</button>
+      </div>
+
+      <div class="drawer-body">
+        <div class="card tight">
+          <h3>Szint beállítás (Gyakorlás)</h3>
+          <div class="segmented" role="tablist" aria-label="Szint választó">
+            <button class="seg" data-level="1">1</button>
+            <button class="seg" data-level="2">2</button>
+            <button class="seg" data-level="3">3</button>
+          </div>
+          <p class="muted small">1: azonos nevező • 2: “könnyű” K.K.N. • 3: vegyes, egyszerűsítéssel</p>
+        </div>
+
+        <div class="card tight">
+          <h3>Hang</h3>
+          <label class="toggle">
+            <input id="toggleSound" type="checkbox" />
+            <span>Apró hangok (helyes/hibás)</span>
+          </label>
+          <label class="toggle">
+            <input id="toggleHaptics" type="checkbox" />
+            <span>Rezgés (ha támogatott)</span>
+          </label>
+        </div>
+
+        <div class="card tight">
+          <h3>Adatok</h3>
+          <button id="btnResetProgress" class="btn danger full">Haladás törlése</button>
+          <p class="muted small">Ezzel nullázod a pontot, streaket és a “paklit”.</p>
+        </div>
+
+        <div class="card tight">
+          <h3>Mi ez?</h3>
+          <p class="muted">
+            Mobilra optimalizált törtedző, statikus webapp — simán feltölthető GitHub Pages-re.
+            Minden feladat előre generált, így nincs ismétlődés egy körön belül.
+          </p>
+        </div>
+      </div>
+    </div>
+    <div id="drawerBackdrop" class="drawer-backdrop"></div>
+  </aside>
+
+  <dialog id="dlgExplain" class="dialog">
+    <div class="dialog-head">
+      <div class="dialog-title">Részletes magyarázat</div>
+      <button id="btnCloseExplain" class="icon-btn" aria-label="Bezárás">✕</button>
+    </div>
+    <div id="explainBody" class="dialog-body"></div>
+    <div class="dialog-foot">
+      <button id="btnGotIt" class="btn primary full">Oké, megyek tovább 🚀</button>
+    </div>
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>

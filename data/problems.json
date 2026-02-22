@@ -1,0 +1,2162 @@
+[
+  {
+    "level": 3,
+    "op": "add",
+    "a": [
+      9,
+      11
+    ],
+    "b": [
+      2,
+      9
+    ],
+    "answer": [
+      103,
+      99
+    ],
+    "answer_mixed": "1 4/99",
+    "explanation": "<ol><li>**1) Közös nevező keresése (K.K.N.):** a 11 és 9 legkisebb közös többszöröse: **99**.</li><li>**2) Bűvész-trükk: átnevezés ugyanarra a nevezőre.**</li><li>• 9/11 = 9×9/11×9 = **81/99**</li><li>• 2/9 = 2×11/9×11 = **22/99**</li><li>**3) Most jöhet a művelet a számlálókkal:** 81 + 22 = **103**</li><li>**4) Nevező marad:** az eredmény (még nem biztos, hogy a legegyszerűbb alak): **103/99**</li><li>**6) Vegyes tört (ha szeretnéd):** 103/99 = **1 4/99**.</li><li>*(A vegyes tört olyan, mint egy egész pizza + még egy szelet… csak ne a monitorra csöpögtesd! 🍕)*</li></ol>"
+  },
+  {
+    "level": 3,
+    "op": "add",
+    "a": [
+      5,
+      11
+    ],
+    "b": [
+      2,
+      9
+    ],
+    "answer": [
+      67,
+      99
+    ],
+    "answer_mixed": "67/99",
+    "explanation": "<ol><li>**1) Közös nevező keresése (K.K.N.):** a 11 és 9 legkisebb közös többszöröse: **99**.</li><li>**2) Bűvész-trükk: átnevezés ugyanarra a nevezőre.**</li><li>• 5/11 = 5×9/11×9 = **45/99**</li><li>• 2/9 = 2×11/9×11 = **22/99**</li><li>**3) Most jöhet a művelet a számlálókkal:** 45 + 22 = **67**</li><li>**4) Nevező marad:** az eredmény (még nem biztos, hogy a legegyszerűbb alak): **67/99**</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 3,
+    "op": "add",
+    "a": [
+      4,
+      11
+    ],
+    "b": [
+      2,
+      9
+    ],
+    "answer": [
+      58,
+      99
+    ],
+    "answer_mixed": "58/99",
+    "explanation": "<ol><li>**1) Közös nevező keresése (K.K.N.):** a 11 és 9 legkisebb közös többszöröse: **99**.</li><li>**2) Bűvész-trükk: átnevezés ugyanarra a nevezőre.**</li><li>• 4/11 = 4×9/11×9 = **36/99**</li><li>• 2/9 = 2×11/9×11 = **22/99**</li><li>**3) Most jöhet a művelet a számlálókkal:** 36 + 22 = **58**</li><li>**4) Nevező marad:** az eredmény (még nem biztos, hogy a legegyszerűbb alak): **58/99**</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 3,
+    "op": "add",
+    "a": [
+      2,
+      5
+    ],
+    "b": [
+      1,
+      8
+    ],
+    "answer": [
+      21,
+      40
+    ],
+    "answer_mixed": "21/40",
+    "explanation": "<ol><li>**1) Közös nevező keresése (K.K.N.):** a 5 és 8 legkisebb közös többszöröse: **40**.</li><li>**2) Bűvész-trükk: átnevezés ugyanarra a nevezőre.**</li><li>• 2/5 = 2×8/5×8 = **16/40**</li><li>• 1/8 = 1×5/8×5 = **5/40**</li><li>**3) Most jöhet a művelet a számlálókkal:** 16 + 5 = **21**</li><li>**4) Nevező marad:** az eredmény (még nem biztos, hogy a legegyszerűbb alak): **21/40**</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 3,
+    "op": "add",
+    "a": [
+      2,
+      7
+    ],
+    "b": [
+      9,
+      10
+    ],
+    "answer": [
+      83,
+      70
+    ],
+    "answer_mixed": "1 13/70",
+    "explanation": "<ol><li>**1) Közös nevező keresése (K.K.N.):** a 7 és 10 legkisebb közös többszöröse: **70**.</li><li>**2) Bűvész-trükk: átnevezés ugyanarra a nevezőre.**</li><li>• 2/7 = 2×10/7×10 = **20/70**</li><li>• 9/10 = 9×7/10×7 = **63/70**</li><li>**3) Most jöhet a művelet a számlálókkal:** 20 + 63 = **83**</li><li>**4) Nevező marad:** az eredmény (még nem biztos, hogy a legegyszerűbb alak): **83/70**</li><li>**6) Vegyes tört (ha szeretnéd):** 83/70 = **1 13/70**.</li><li>*(A vegyes tört olyan, mint egy egész pizza + még egy szelet… csak ne a monitorra csöpögtesd! 🍕)*</li></ol>"
+  },
+  {
+    "level": 3,
+    "op": "add",
+    "a": [
+      1,
+      12
+    ],
+    "b": [
+      3,
+      8
+    ],
+    "answer": [
+      11,
+      24
+    ],
+    "answer_mixed": "11/24",
+    "explanation": "<ol><li>**1) Közös nevező keresése (K.K.N.):** a 12 és 8 legkisebb közös többszöröse: **24**.</li><li>**2) Bűvész-trükk: átnevezés ugyanarra a nevezőre.**</li><li>• 1/12 = 1×2/12×2 = **2/24**</li><li>• 3/8 = 3×3/8×3 = **9/24**</li><li>**3) Most jöhet a művelet a számlálókkal:** 2 + 9 = **11**</li><li>**4) Nevező marad:** az eredmény (még nem biztos, hogy a legegyszerűbb alak): **11/24**</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 3,
+    "op": "add",
+    "a": [
+      4,
+      5
+    ],
+    "b": [
+      11,
+      12
+    ],
+    "answer": [
+      103,
+      60
+    ],
+    "answer_mixed": "1 43/60",
+    "explanation": "<ol><li>**1) Közös nevező keresése (K.K.N.):** a 5 és 12 legkisebb közös többszöröse: **60**.</li><li>**2) Bűvész-trükk: átnevezés ugyanarra a nevezőre.**</li><li>• 4/5 = 4×12/5×12 = **48/60**</li><li>• 11/12 = 11×5/12×5 = **55/60**</li><li>**3) Most jöhet a művelet a számlálókkal:** 48 + 55 = **103**</li><li>**4) Nevező marad:** az eredmény (még nem biztos, hogy a legegyszerűbb alak): **103/60**</li><li>**6) Vegyes tört (ha szeretnéd):** 103/60 = **1 43/60**.</li><li>*(A vegyes tört olyan, mint egy egész pizza + még egy szelet… csak ne a monitorra csöpögtesd! 🍕)*</li></ol>"
+  },
+  {
+    "level": 3,
+    "op": "add",
+    "a": [
+      7,
+      8
+    ],
+    "b": [
+      6,
+      11
+    ],
+    "answer": [
+      125,
+      88
+    ],
+    "answer_mixed": "1 37/88",
+    "explanation": "<ol><li>**1) Közös nevező keresése (K.K.N.):** a 8 és 11 legkisebb közös többszöröse: **88**.</li><li>**2) Bűvész-trükk: átnevezés ugyanarra a nevezőre.**</li><li>• 7/8 = 7×11/8×11 = **77/88**</li><li>• 6/11 = 6×8/11×8 = **48/88**</li><li>**3) Most jöhet a művelet a számlálókkal:** 77 + 48 = **125**</li><li>**4) Nevező marad:** az eredmény (még nem biztos, hogy a legegyszerűbb alak): **125/88**</li><li>**6) Vegyes tört (ha szeretnéd):** 125/88 = **1 37/88**.</li><li>*(A vegyes tört olyan, mint egy egész pizza + még egy szelet… csak ne a monitorra csöpögtesd! 🍕)*</li></ol>"
+  },
+  {
+    "level": 3,
+    "op": "sub",
+    "a": [
+      9,
+      10
+    ],
+    "b": [
+      5,
+      11
+    ],
+    "answer": [
+      49,
+      110
+    ],
+    "answer_mixed": "49/110",
+    "explanation": "<ol><li>**1) Közös nevező keresése (K.K.N.):** a 10 és 11 legkisebb közös többszöröse: **110**.</li><li>**2) Bűvész-trükk: átnevezés ugyanarra a nevezőre.**</li><li>• 9/10 = 9×11/10×11 = **99/110**</li><li>• 5/11 = 5×10/11×10 = **50/110**</li><li>**3) Most jöhet a művelet a számlálókkal:** 99 − 50 = **49**</li><li>**4) Nevező marad:** az eredmény (még nem biztos, hogy a legegyszerűbb alak): **49/110**</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 3,
+    "op": "add",
+    "a": [
+      2,
+      7
+    ],
+    "b": [
+      11,
+      12
+    ],
+    "answer": [
+      101,
+      84
+    ],
+    "answer_mixed": "1 17/84",
+    "explanation": "<ol><li>**1) Közös nevező keresése (K.K.N.):** a 7 és 12 legkisebb közös többszöröse: **84**.</li><li>**2) Bűvész-trükk: átnevezés ugyanarra a nevezőre.**</li><li>• 2/7 = 2×12/7×12 = **24/84**</li><li>• 11/12 = 11×7/12×7 = **77/84**</li><li>**3) Most jöhet a művelet a számlálókkal:** 24 + 77 = **101**</li><li>**4) Nevező marad:** az eredmény (még nem biztos, hogy a legegyszerűbb alak): **101/84**</li><li>**6) Vegyes tört (ha szeretnéd):** 101/84 = **1 17/84**.</li><li>*(A vegyes tört olyan, mint egy egész pizza + még egy szelet… csak ne a monitorra csöpögtesd! 🍕)*</li></ol>"
+  },
+  {
+    "level": 3,
+    "op": "sub",
+    "a": [
+      9,
+      10
+    ],
+    "b": [
+      3,
+      11
+    ],
+    "answer": [
+      69,
+      110
+    ],
+    "answer_mixed": "69/110",
+    "explanation": "<ol><li>**1) Közös nevező keresése (K.K.N.):** a 10 és 11 legkisebb közös többszöröse: **110**.</li><li>**2) Bűvész-trükk: átnevezés ugyanarra a nevezőre.**</li><li>• 9/10 = 9×11/10×11 = **99/110**</li><li>• 3/11 = 3×10/11×10 = **30/110**</li><li>**3) Most jöhet a művelet a számlálókkal:** 99 − 30 = **69**</li><li>**4) Nevező marad:** az eredmény (még nem biztos, hogy a legegyszerűbb alak): **69/110**</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 3,
+    "op": "add",
+    "a": [
+      7,
+      9
+    ],
+    "b": [
+      1,
+      7
+    ],
+    "answer": [
+      58,
+      63
+    ],
+    "answer_mixed": "58/63",
+    "explanation": "<ol><li>**1) Közös nevező keresése (K.K.N.):** a 9 és 7 legkisebb közös többszöröse: **63**.</li><li>**2) Bűvész-trükk: átnevezés ugyanarra a nevezőre.**</li><li>• 7/9 = 7×7/9×7 = **49/63**</li><li>• 1/7 = 1×9/7×9 = **9/63**</li><li>**3) Most jöhet a művelet a számlálókkal:** 49 + 9 = **58**</li><li>**4) Nevező marad:** az eredmény (még nem biztos, hogy a legegyszerűbb alak): **58/63**</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 1,
+    "op": "sub",
+    "a": [
+      4,
+      5
+    ],
+    "b": [
+      3,
+      5
+    ],
+    "answer": [
+      1,
+      5
+    ],
+    "answer_mixed": "1/5",
+    "explanation": "<ol><li>**1) Közös nevező?** Szerencsénk van: mindkettőnek 5 a nevezője.</li><li>**2) Számlálók művelete:** 4 − 3 = **1**.</li><li>**3) Nevező marad:** az eredmény: **1/5**.</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 3,
+    "op": "add",
+    "a": [
+      3,
+      7
+    ],
+    "b": [
+      10,
+      11
+    ],
+    "answer": [
+      103,
+      77
+    ],
+    "answer_mixed": "1 26/77",
+    "explanation": "<ol><li>**1) Közös nevező keresése (K.K.N.):** a 7 és 11 legkisebb közös többszöröse: **77**.</li><li>**2) Bűvész-trükk: átnevezés ugyanarra a nevezőre.**</li><li>• 3/7 = 3×11/7×11 = **33/77**</li><li>• 10/11 = 10×7/11×7 = **70/77**</li><li>**3) Most jöhet a művelet a számlálókkal:** 33 + 70 = **103**</li><li>**4) Nevező marad:** az eredmény (még nem biztos, hogy a legegyszerűbb alak): **103/77**</li><li>**6) Vegyes tört (ha szeretnéd):** 103/77 = **1 26/77**.</li><li>*(A vegyes tört olyan, mint egy egész pizza + még egy szelet… csak ne a monitorra csöpögtesd! 🍕)*</li></ol>"
+  },
+  {
+    "level": 3,
+    "op": "add",
+    "a": [
+      7,
+      10
+    ],
+    "b": [
+      3,
+      11
+    ],
+    "answer": [
+      107,
+      110
+    ],
+    "answer_mixed": "107/110",
+    "explanation": "<ol><li>**1) Közös nevező keresése (K.K.N.):** a 10 és 11 legkisebb közös többszöröse: **110**.</li><li>**2) Bűvész-trükk: átnevezés ugyanarra a nevezőre.**</li><li>• 7/10 = 7×11/10×11 = **77/110**</li><li>• 3/11 = 3×10/11×10 = **30/110**</li><li>**3) Most jöhet a művelet a számlálókkal:** 77 + 30 = **107**</li><li>**4) Nevező marad:** az eredmény (még nem biztos, hogy a legegyszerűbb alak): **107/110**</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 3,
+    "op": "add",
+    "a": [
+      6,
+      7
+    ],
+    "b": [
+      2,
+      11
+    ],
+    "answer": [
+      80,
+      77
+    ],
+    "answer_mixed": "1 3/77",
+    "explanation": "<ol><li>**1) Közös nevező keresése (K.K.N.):** a 7 és 11 legkisebb közös többszöröse: **77**.</li><li>**2) Bűvész-trükk: átnevezés ugyanarra a nevezőre.**</li><li>• 6/7 = 6×11/7×11 = **66/77**</li><li>• 2/11 = 2×7/11×7 = **14/77**</li><li>**3) Most jöhet a művelet a számlálókkal:** 66 + 14 = **80**</li><li>**4) Nevező marad:** az eredmény (még nem biztos, hogy a legegyszerűbb alak): **80/77**</li><li>**6) Vegyes tört (ha szeretnéd):** 80/77 = **1 3/77**.</li><li>*(A vegyes tört olyan, mint egy egész pizza + még egy szelet… csak ne a monitorra csöpögtesd! 🍕)*</li></ol>"
+  },
+  {
+    "level": 3,
+    "op": "sub",
+    "a": [
+      1,
+      2
+    ],
+    "b": [
+      3,
+      11
+    ],
+    "answer": [
+      5,
+      22
+    ],
+    "answer_mixed": "5/22",
+    "explanation": "<ol><li>**1) Közös nevező keresése (K.K.N.):** a 2 és 11 legkisebb közös többszöröse: **22**.</li><li>**2) Bűvész-trükk: átnevezés ugyanarra a nevezőre.**</li><li>• 1/2 = 1×11/2×11 = **11/22**</li><li>• 3/11 = 3×2/11×2 = **6/22**</li><li>**3) Most jöhet a művelet a számlálókkal:** 11 − 6 = **5**</li><li>**4) Nevező marad:** az eredmény (még nem biztos, hogy a legegyszerűbb alak): **5/22**</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 1,
+    "op": "add",
+    "a": [
+      1,
+      2
+    ],
+    "b": [
+      1,
+      2
+    ],
+    "answer": [
+      1,
+      1
+    ],
+    "answer_mixed": "1",
+    "explanation": "<ol><li>**1) Közös nevező?** Szerencsénk van: mindkettőnek 2 a nevezője.</li><li>**2) Számlálók művelete:** 1 + 1 = **2**.</li><li>**3) Nevező marad:** az eredmény: **2/2**.</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 3,
+    "op": "add",
+    "a": [
+      7,
+      10
+    ],
+    "b": [
+      1,
+      4
+    ],
+    "answer": [
+      19,
+      20
+    ],
+    "answer_mixed": "19/20",
+    "explanation": "<ol><li>**1) Közös nevező keresése (K.K.N.):** a 10 és 4 legkisebb közös többszöröse: **20**.</li><li>**2) Bűvész-trükk: átnevezés ugyanarra a nevezőre.**</li><li>• 7/10 = 7×2/10×2 = **14/20**</li><li>• 1/4 = 1×5/4×5 = **5/20**</li><li>**3) Most jöhet a művelet a számlálókkal:** 14 + 5 = **19**</li><li>**4) Nevező marad:** az eredmény (még nem biztos, hogy a legegyszerűbb alak): **19/20**</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 3,
+    "op": "sub",
+    "a": [
+      2,
+      11
+    ],
+    "b": [
+      1,
+      9
+    ],
+    "answer": [
+      7,
+      99
+    ],
+    "answer_mixed": "7/99",
+    "explanation": "<ol><li>**1) Közös nevező keresése (K.K.N.):** a 11 és 9 legkisebb közös többszöröse: **99**.</li><li>**2) Bűvész-trükk: átnevezés ugyanarra a nevezőre.**</li><li>• 2/11 = 2×9/11×9 = **18/99**</li><li>• 1/9 = 1×11/9×11 = **11/99**</li><li>**3) Most jöhet a művelet a számlálókkal:** 18 − 11 = **7**</li><li>**4) Nevező marad:** az eredmény (még nem biztos, hogy a legegyszerűbb alak): **7/99**</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 2,
+    "op": "add",
+    "a": [
+      11,
+      12
+    ],
+    "b": [
+      1,
+      2
+    ],
+    "answer": [
+      17,
+      12
+    ],
+    "answer_mixed": "1 5/12",
+    "explanation": "<ol><li>**1) Közös nevező keresése (K.K.N.):** a 12 és 2 legkisebb közös többszöröse: **12**.</li><li>**2) Bűvész-trükk: átnevezés ugyanarra a nevezőre.**</li><li>• 11/12 = 11×1/12×1 = **11/12**</li><li>• 1/2 = 1×6/2×6 = **6/12**</li><li>**3) Most jöhet a művelet a számlálókkal:** 11 + 6 = **17**</li><li>**4) Nevező marad:** az eredmény (még nem biztos, hogy a legegyszerűbb alak): **17/12**</li><li>**6) Vegyes tört (ha szeretnéd):** 17/12 = **1 5/12**.</li><li>*(A vegyes tört olyan, mint egy egész pizza + még egy szelet… csak ne a monitorra csöpögtesd! 🍕)*</li></ol>"
+  },
+  {
+    "level": 3,
+    "op": "add",
+    "a": [
+      1,
+      7
+    ],
+    "b": [
+      8,
+      11
+    ],
+    "answer": [
+      67,
+      77
+    ],
+    "answer_mixed": "67/77",
+    "explanation": "<ol><li>**1) Közös nevező keresése (K.K.N.):** a 7 és 11 legkisebb közös többszöröse: **77**.</li><li>**2) Bűvész-trükk: átnevezés ugyanarra a nevezőre.**</li><li>• 1/7 = 1×11/7×11 = **11/77**</li><li>• 8/11 = 8×7/11×7 = **56/77**</li><li>**3) Most jöhet a művelet a számlálókkal:** 11 + 56 = **67**</li><li>**4) Nevező marad:** az eredmény (még nem biztos, hogy a legegyszerűbb alak): **67/77**</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 3,
+    "op": "sub",
+    "a": [
+      8,
+      11
+    ],
+    "b": [
+      1,
+      6
+    ],
+    "answer": [
+      37,
+      66
+    ],
+    "answer_mixed": "37/66",
+    "explanation": "<ol><li>**1) Közös nevező keresése (K.K.N.):** a 11 és 6 legkisebb közös többszöröse: **66**.</li><li>**2) Bűvész-trükk: átnevezés ugyanarra a nevezőre.**</li><li>• 8/11 = 8×6/11×6 = **48/66**</li><li>• 1/6 = 1×11/6×11 = **11/66**</li><li>**3) Most jöhet a művelet a számlálókkal:** 48 − 11 = **37**</li><li>**4) Nevező marad:** az eredmény (még nem biztos, hogy a legegyszerűbb alak): **37/66**</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 3,
+    "op": "add",
+    "a": [
+      7,
+      11
+    ],
+    "b": [
+      1,
+      3
+    ],
+    "answer": [
+      32,
+      33
+    ],
+    "answer_mixed": "32/33",
+    "explanation": "<ol><li>**1) Közös nevező keresése (K.K.N.):** a 11 és 3 legkisebb közös többszöröse: **33**.</li><li>**2) Bűvész-trükk: átnevezés ugyanarra a nevezőre.**</li><li>• 7/11 = 7×3/11×3 = **21/33**</li><li>• 1/3 = 1×11/3×11 = **11/33**</li><li>**3) Most jöhet a művelet a számlálókkal:** 21 + 11 = **32**</li><li>**4) Nevező marad:** az eredmény (még nem biztos, hogy a legegyszerűbb alak): **32/33**</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 3,
+    "op": "sub",
+    "a": [
+      10,
+      11
+    ],
+    "b": [
+      5,
+      11
+    ],
+    "answer": [
+      5,
+      11
+    ],
+    "answer_mixed": "5/11",
+    "explanation": "<ol><li>**1) Közös nevező?** Szerencsénk van: mindkettőnek 11 a nevezője.</li><li>**2) Számlálók művelete:** 10 − 5 = **5**.</li><li>**3) Nevező marad:** az eredmény: **5/11**.</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 3,
+    "op": "add",
+    "a": [
+      1,
+      6
+    ],
+    "b": [
+      5,
+      8
+    ],
+    "answer": [
+      19,
+      24
+    ],
+    "answer_mixed": "19/24",
+    "explanation": "<ol><li>**1) Közös nevező keresése (K.K.N.):** a 6 és 8 legkisebb közös többszöröse: **24**.</li><li>**2) Bűvész-trükk: átnevezés ugyanarra a nevezőre.**</li><li>• 1/6 = 1×4/6×4 = **4/24**</li><li>• 5/8 = 5×3/8×3 = **15/24**</li><li>**3) Most jöhet a művelet a számlálókkal:** 4 + 15 = **19**</li><li>**4) Nevező marad:** az eredmény (még nem biztos, hogy a legegyszerűbb alak): **19/24**</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 2,
+    "op": "add",
+    "a": [
+      3,
+      10
+    ],
+    "b": [
+      1,
+      5
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "answer_mixed": "1/2",
+    "explanation": "<ol><li>**1) Közös nevező keresése (K.K.N.):** a 10 és 5 legkisebb közös többszöröse: **10**.</li><li>**2) Bűvész-trükk: átnevezés ugyanarra a nevezőre.**</li><li>• 3/10 = 3×1/10×1 = **3/10**</li><li>• 1/5 = 1×2/5×2 = **2/10**</li><li>**3) Most jöhet a művelet a számlálókkal:** 3 + 2 = **5**</li><li>**4) Nevező marad:** az eredmény (még nem biztos, hogy a legegyszerűbb alak): **5/10**</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 3,
+    "op": "sub",
+    "a": [
+      7,
+      10
+    ],
+    "b": [
+      5,
+      12
+    ],
+    "answer": [
+      17,
+      60
+    ],
+    "answer_mixed": "17/60",
+    "explanation": "<ol><li>**1) Közös nevező keresése (K.K.N.):** a 10 és 12 legkisebb közös többszöröse: **60**.</li><li>**2) Bűvész-trükk: átnevezés ugyanarra a nevezőre.**</li><li>• 7/10 = 7×6/10×6 = **42/60**</li><li>• 5/12 = 5×5/12×5 = **25/60**</li><li>**3) Most jöhet a művelet a számlálókkal:** 42 − 25 = **17**</li><li>**4) Nevező marad:** az eredmény (még nem biztos, hogy a legegyszerűbb alak): **17/60**</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 3,
+    "op": "add",
+    "a": [
+      2,
+      11
+    ],
+    "b": [
+      1,
+      6
+    ],
+    "answer": [
+      23,
+      66
+    ],
+    "answer_mixed": "23/66",
+    "explanation": "<ol><li>**1) Közös nevező keresése (K.K.N.):** a 11 és 6 legkisebb közös többszöröse: **66**.</li><li>**2) Bűvész-trükk: átnevezés ugyanarra a nevezőre.**</li><li>• 2/11 = 2×6/11×6 = **12/66**</li><li>• 1/6 = 1×11/6×11 = **11/66**</li><li>**3) Most jöhet a művelet a számlálókkal:** 12 + 11 = **23**</li><li>**4) Nevező marad:** az eredmény (még nem biztos, hogy a legegyszerűbb alak): **23/66**</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 3,
+    "op": "add",
+    "a": [
+      1,
+      4
+    ],
+    "b": [
+      9,
+      11
+    ],
+    "answer": [
+      47,
+      44
+    ],
+    "answer_mixed": "1 3/44",
+    "explanation": "<ol><li>**1) Közös nevező keresése (K.K.N.):** a 4 és 11 legkisebb közös többszöröse: **44**.</li><li>**2) Bűvész-trükk: átnevezés ugyanarra a nevezőre.**</li><li>• 1/4 = 1×11/4×11 = **11/44**</li><li>• 9/11 = 9×4/11×4 = **36/44**</li><li>**3) Most jöhet a művelet a számlálókkal:** 11 + 36 = **47**</li><li>**4) Nevező marad:** az eredmény (még nem biztos, hogy a legegyszerűbb alak): **47/44**</li><li>**6) Vegyes tört (ha szeretnéd):** 47/44 = **1 3/44**.</li><li>*(A vegyes tört olyan, mint egy egész pizza + még egy szelet… csak ne a monitorra csöpögtesd! 🍕)*</li></ol>"
+  },
+  {
+    "level": 3,
+    "op": "sub",
+    "a": [
+      3,
+      8
+    ],
+    "b": [
+      1,
+      7
+    ],
+    "answer": [
+      13,
+      56
+    ],
+    "answer_mixed": "13/56",
+    "explanation": "<ol><li>**1) Közös nevező keresése (K.K.N.):** a 8 és 7 legkisebb közös többszöröse: **56**.</li><li>**2) Bűvész-trükk: átnevezés ugyanarra a nevezőre.**</li><li>• 3/8 = 3×7/8×7 = **21/56**</li><li>• 1/7 = 1×8/7×8 = **8/56**</li><li>**3) Most jöhet a művelet a számlálókkal:** 21 − 8 = **13**</li><li>**4) Nevező marad:** az eredmény (még nem biztos, hogy a legegyszerűbb alak): **13/56**</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 3,
+    "op": "add",
+    "a": [
+      1,
+      11
+    ],
+    "b": [
+      2,
+      9
+    ],
+    "answer": [
+      31,
+      99
+    ],
+    "answer_mixed": "31/99",
+    "explanation": "<ol><li>**1) Közös nevező keresése (K.K.N.):** a 11 és 9 legkisebb közös többszöröse: **99**.</li><li>**2) Bűvész-trükk: átnevezés ugyanarra a nevezőre.**</li><li>• 1/11 = 1×9/11×9 = **9/99**</li><li>• 2/9 = 2×11/9×11 = **22/99**</li><li>**3) Most jöhet a művelet a számlálókkal:** 9 + 22 = **31**</li><li>**4) Nevező marad:** az eredmény (még nem biztos, hogy a legegyszerűbb alak): **31/99**</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 3,
+    "op": "sub",
+    "a": [
+      9,
+      10
+    ],
+    "b": [
+      5,
+      7
+    ],
+    "answer": [
+      13,
+      70
+    ],
+    "answer_mixed": "13/70",
+    "explanation": "<ol><li>**1) Közös nevező keresése (K.K.N.):** a 10 és 7 legkisebb közös többszöröse: **70**.</li><li>**2) Bűvész-trükk: átnevezés ugyanarra a nevezőre.**</li><li>• 9/10 = 9×7/10×7 = **63/70**</li><li>• 5/7 = 5×10/7×10 = **50/70**</li><li>**3) Most jöhet a művelet a számlálókkal:** 63 − 50 = **13**</li><li>**4) Nevező marad:** az eredmény (még nem biztos, hogy a legegyszerűbb alak): **13/70**</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 3,
+    "op": "sub",
+    "a": [
+      6,
+      11
+    ],
+    "b": [
+      6,
+      11
+    ],
+    "answer": [
+      0,
+      1
+    ],
+    "answer_mixed": "0/1",
+    "explanation": "<ol><li>**1) Közös nevező?** Szerencsénk van: mindkettőnek 11 a nevezője.</li><li>**2) Számlálók művelete:** 6 − 6 = **0**.</li><li>**3) Nevező marad:** az eredmény: **0/11**.</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 3,
+    "op": "sub",
+    "a": [
+      3,
+      5
+    ],
+    "b": [
+      4,
+      11
+    ],
+    "answer": [
+      13,
+      55
+    ],
+    "answer_mixed": "13/55",
+    "explanation": "<ol><li>**1) Közös nevező keresése (K.K.N.):** a 5 és 11 legkisebb közös többszöröse: **55**.</li><li>**2) Bűvész-trükk: átnevezés ugyanarra a nevezőre.**</li><li>• 3/5 = 3×11/5×11 = **33/55**</li><li>• 4/11 = 4×5/11×5 = **20/55**</li><li>**3) Most jöhet a művelet a számlálókkal:** 33 − 20 = **13**</li><li>**4) Nevező marad:** az eredmény (még nem biztos, hogy a legegyszerűbb alak): **13/55**</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 2,
+    "op": "sub",
+    "a": [
+      2,
+      3
+    ],
+    "b": [
+      1,
+      9
+    ],
+    "answer": [
+      5,
+      9
+    ],
+    "answer_mixed": "5/9",
+    "explanation": "<ol><li>**1) Közös nevező keresése (K.K.N.):** a 3 és 9 legkisebb közös többszöröse: **9**.</li><li>**2) Bűvész-trükk: átnevezés ugyanarra a nevezőre.**</li><li>• 2/3 = 2×3/3×3 = **6/9**</li><li>• 1/9 = 1×1/9×1 = **1/9**</li><li>**3) Most jöhet a művelet a számlálókkal:** 6 − 1 = **5**</li><li>**4) Nevező marad:** az eredmény (még nem biztos, hogy a legegyszerűbb alak): **5/9**</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 3,
+    "op": "sub",
+    "a": [
+      5,
+      11
+    ],
+    "b": [
+      3,
+      7
+    ],
+    "answer": [
+      2,
+      77
+    ],
+    "answer_mixed": "2/77",
+    "explanation": "<ol><li>**1) Közös nevező keresése (K.K.N.):** a 11 és 7 legkisebb közös többszöröse: **77**.</li><li>**2) Bűvész-trükk: átnevezés ugyanarra a nevezőre.**</li><li>• 5/11 = 5×7/11×7 = **35/77**</li><li>• 3/7 = 3×11/7×11 = **33/77**</li><li>**3) Most jöhet a művelet a számlálókkal:** 35 − 33 = **2**</li><li>**4) Nevező marad:** az eredmény (még nem biztos, hogy a legegyszerűbb alak): **2/77**</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 3,
+    "op": "sub",
+    "a": [
+      3,
+      8
+    ],
+    "b": [
+      1,
+      12
+    ],
+    "answer": [
+      7,
+      24
+    ],
+    "answer_mixed": "7/24",
+    "explanation": "<ol><li>**1) Közös nevező keresése (K.K.N.):** a 8 és 12 legkisebb közös többszöröse: **24**.</li><li>**2) Bűvész-trükk: átnevezés ugyanarra a nevezőre.**</li><li>• 3/8 = 3×3/8×3 = **9/24**</li><li>• 1/12 = 1×2/12×2 = **2/24**</li><li>**3) Most jöhet a művelet a számlálókkal:** 9 − 2 = **7**</li><li>**4) Nevező marad:** az eredmény (még nem biztos, hogy a legegyszerűbb alak): **7/24**</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 2,
+    "op": "sub",
+    "a": [
+      11,
+      12
+    ],
+    "b": [
+      3,
+      4
+    ],
+    "answer": [
+      1,
+      6
+    ],
+    "answer_mixed": "1/6",
+    "explanation": "<ol><li>**1) Közös nevező keresése (K.K.N.):** a 12 és 4 legkisebb közös többszöröse: **12**.</li><li>**2) Bűvész-trükk: átnevezés ugyanarra a nevezőre.**</li><li>• 11/12 = 11×1/12×1 = **11/12**</li><li>• 3/4 = 3×3/4×3 = **9/12**</li><li>**3) Most jöhet a művelet a számlálókkal:** 11 − 9 = **2**</li><li>**4) Nevező marad:** az eredmény (még nem biztos, hogy a legegyszerűbb alak): **2/12**</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 2,
+    "op": "add",
+    "a": [
+      2,
+      3
+    ],
+    "b": [
+      2,
+      9
+    ],
+    "answer": [
+      8,
+      9
+    ],
+    "answer_mixed": "8/9",
+    "explanation": "<ol><li>**1) Közös nevező keresése (K.K.N.):** a 3 és 9 legkisebb közös többszöröse: **9**.</li><li>**2) Bűvész-trükk: átnevezés ugyanarra a nevezőre.**</li><li>• 2/3 = 2×3/3×3 = **6/9**</li><li>• 2/9 = 2×1/9×1 = **2/9**</li><li>**3) Most jöhet a művelet a számlálókkal:** 6 + 2 = **8**</li><li>**4) Nevező marad:** az eredmény (még nem biztos, hogy a legegyszerűbb alak): **8/9**</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 2,
+    "op": "add",
+    "a": [
+      1,
+      2
+    ],
+    "b": [
+      7,
+      10
+    ],
+    "answer": [
+      6,
+      5
+    ],
+    "answer_mixed": "1 1/5",
+    "explanation": "<ol><li>**1) Közös nevező keresése (K.K.N.):** a 2 és 10 legkisebb közös többszöröse: **10**.</li><li>**2) Bűvész-trükk: átnevezés ugyanarra a nevezőre.**</li><li>• 1/2 = 1×5/2×5 = **5/10**</li><li>• 7/10 = 7×1/10×1 = **7/10**</li><li>**3) Most jöhet a művelet a számlálókkal:** 5 + 7 = **12**</li><li>**4) Nevező marad:** az eredmény (még nem biztos, hogy a legegyszerűbb alak): **12/10**</li><li>**6) Vegyes tört (ha szeretnéd):** 6/5 = **1 1/5**.</li><li>*(A vegyes tört olyan, mint egy egész pizza + még egy szelet… csak ne a monitorra csöpögtesd! 🍕)*</li></ol>"
+  },
+  {
+    "level": 2,
+    "op": "sub",
+    "a": [
+      11,
+      12
+    ],
+    "b": [
+      1,
+      4
+    ],
+    "answer": [
+      2,
+      3
+    ],
+    "answer_mixed": "2/3",
+    "explanation": "<ol><li>**1) Közös nevező keresése (K.K.N.):** a 12 és 4 legkisebb közös többszöröse: **12**.</li><li>**2) Bűvész-trükk: átnevezés ugyanarra a nevezőre.**</li><li>• 11/12 = 11×1/12×1 = **11/12**</li><li>• 1/4 = 1×3/4×3 = **3/12**</li><li>**3) Most jöhet a művelet a számlálókkal:** 11 − 3 = **8**</li><li>**4) Nevező marad:** az eredmény (még nem biztos, hogy a legegyszerűbb alak): **8/12**</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 3,
+    "op": "sub",
+    "a": [
+      5,
+      7
+    ],
+    "b": [
+      2,
+      11
+    ],
+    "answer": [
+      41,
+      77
+    ],
+    "answer_mixed": "41/77",
+    "explanation": "<ol><li>**1) Közös nevező keresése (K.K.N.):** a 7 és 11 legkisebb közös többszöröse: **77**.</li><li>**2) Bűvész-trükk: átnevezés ugyanarra a nevezőre.**</li><li>• 5/7 = 5×11/7×11 = **55/77**</li><li>• 2/11 = 2×7/11×7 = **14/77**</li><li>**3) Most jöhet a művelet a számlálókkal:** 55 − 14 = **41**</li><li>**4) Nevező marad:** az eredmény (még nem biztos, hogy a legegyszerűbb alak): **41/77**</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 1,
+    "op": "sub",
+    "a": [
+      6,
+      7
+    ],
+    "b": [
+      3,
+      7
+    ],
+    "answer": [
+      3,
+      7
+    ],
+    "answer_mixed": "3/7",
+    "explanation": "<ol><li>**1) Közös nevező?** Szerencsénk van: mindkettőnek 7 a nevezője.</li><li>**2) Számlálók művelete:** 6 − 3 = **3**.</li><li>**3) Nevező marad:** az eredmény: **3/7**.</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 3,
+    "op": "sub",
+    "a": [
+      2,
+      3
+    ],
+    "b": [
+      1,
+      7
+    ],
+    "answer": [
+      11,
+      21
+    ],
+    "answer_mixed": "11/21",
+    "explanation": "<ol><li>**1) Közös nevező keresése (K.K.N.):** a 3 és 7 legkisebb közös többszöröse: **21**.</li><li>**2) Bűvész-trükk: átnevezés ugyanarra a nevezőre.**</li><li>• 2/3 = 2×7/3×7 = **14/21**</li><li>• 1/7 = 1×3/7×3 = **3/21**</li><li>**3) Most jöhet a művelet a számlálókkal:** 14 − 3 = **11**</li><li>**4) Nevező marad:** az eredmény (még nem biztos, hogy a legegyszerűbb alak): **11/21**</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 3,
+    "op": "sub",
+    "a": [
+      7,
+      10
+    ],
+    "b": [
+      2,
+      3
+    ],
+    "answer": [
+      1,
+      30
+    ],
+    "answer_mixed": "1/30",
+    "explanation": "<ol><li>**1) Közös nevező keresése (K.K.N.):** a 10 és 3 legkisebb közös többszöröse: **30**.</li><li>**2) Bűvész-trükk: átnevezés ugyanarra a nevezőre.**</li><li>• 7/10 = 7×3/10×3 = **21/30**</li><li>• 2/3 = 2×10/3×10 = **20/30**</li><li>**3) Most jöhet a művelet a számlálókkal:** 21 − 20 = **1**</li><li>**4) Nevező marad:** az eredmény (még nem biztos, hogy a legegyszerűbb alak): **1/30**</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 2,
+    "op": "sub",
+    "a": [
+      2,
+      5
+    ],
+    "b": [
+      3,
+      10
+    ],
+    "answer": [
+      1,
+      10
+    ],
+    "answer_mixed": "1/10",
+    "explanation": "<ol><li>**1) Közös nevező keresése (K.K.N.):** a 5 és 10 legkisebb közös többszöröse: **10**.</li><li>**2) Bűvész-trükk: átnevezés ugyanarra a nevezőre.**</li><li>• 2/5 = 2×2/5×2 = **4/10**</li><li>• 3/10 = 3×1/10×1 = **3/10**</li><li>**3) Most jöhet a művelet a számlálókkal:** 4 − 3 = **1**</li><li>**4) Nevező marad:** az eredmény (még nem biztos, hogy a legegyszerűbb alak): **1/10**</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 3,
+    "op": "sub",
+    "a": [
+      7,
+      9
+    ],
+    "b": [
+      3,
+      7
+    ],
+    "answer": [
+      22,
+      63
+    ],
+    "answer_mixed": "22/63",
+    "explanation": "<ol><li>**1) Közös nevező keresése (K.K.N.):** a 9 és 7 legkisebb közös többszöröse: **63**.</li><li>**2) Bűvész-trükk: átnevezés ugyanarra a nevezőre.**</li><li>• 7/9 = 7×7/9×7 = **49/63**</li><li>• 3/7 = 3×9/7×9 = **27/63**</li><li>**3) Most jöhet a művelet a számlálókkal:** 49 − 27 = **22**</li><li>**4) Nevező marad:** az eredmény (még nem biztos, hogy a legegyszerűbb alak): **22/63**</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 3,
+    "op": "sub",
+    "a": [
+      3,
+      10
+    ],
+    "b": [
+      1,
+      7
+    ],
+    "answer": [
+      11,
+      70
+    ],
+    "answer_mixed": "11/70",
+    "explanation": "<ol><li>**1) Közös nevező keresése (K.K.N.):** a 10 és 7 legkisebb közös többszöröse: **70**.</li><li>**2) Bűvész-trükk: átnevezés ugyanarra a nevezőre.**</li><li>• 3/10 = 3×7/10×7 = **21/70**</li><li>• 1/7 = 1×10/7×10 = **10/70**</li><li>**3) Most jöhet a művelet a számlálókkal:** 21 − 10 = **11**</li><li>**4) Nevező marad:** az eredmény (még nem biztos, hogy a legegyszerűbb alak): **11/70**</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 3,
+    "op": "sub",
+    "a": [
+      5,
+      7
+    ],
+    "b": [
+      5,
+      9
+    ],
+    "answer": [
+      10,
+      63
+    ],
+    "answer_mixed": "10/63",
+    "explanation": "<ol><li>**1) Közös nevező keresése (K.K.N.):** a 7 és 9 legkisebb közös többszöröse: **63**.</li><li>**2) Bűvész-trükk: átnevezés ugyanarra a nevezőre.**</li><li>• 5/7 = 5×9/7×9 = **45/63**</li><li>• 5/9 = 5×7/9×7 = **35/63**</li><li>**3) Most jöhet a művelet a számlálókkal:** 45 − 35 = **10**</li><li>**4) Nevező marad:** az eredmény (még nem biztos, hogy a legegyszerűbb alak): **10/63**</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 3,
+    "op": "sub",
+    "a": [
+      3,
+      11
+    ],
+    "b": [
+      1,
+      11
+    ],
+    "answer": [
+      2,
+      11
+    ],
+    "answer_mixed": "2/11",
+    "explanation": "<ol><li>**1) Közös nevező?** Szerencsénk van: mindkettőnek 11 a nevezője.</li><li>**2) Számlálók művelete:** 3 − 1 = **2**.</li><li>**3) Nevező marad:** az eredmény: **2/11**.</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 1,
+    "op": "add",
+    "a": [
+      1,
+      5
+    ],
+    "b": [
+      1,
+      5
+    ],
+    "answer": [
+      2,
+      5
+    ],
+    "answer_mixed": "2/5",
+    "explanation": "<ol><li>**1) Közös nevező?** Szerencsénk van: mindkettőnek 5 a nevezője.</li><li>**2) Számlálók művelete:** 1 + 1 = **2**.</li><li>**3) Nevező marad:** az eredmény: **2/5**.</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 2,
+    "op": "add",
+    "a": [
+      11,
+      12
+    ],
+    "b": [
+      1,
+      4
+    ],
+    "answer": [
+      7,
+      6
+    ],
+    "answer_mixed": "1 1/6",
+    "explanation": "<ol><li>**1) Közös nevező keresése (K.K.N.):** a 12 és 4 legkisebb közös többszöröse: **12**.</li><li>**2) Bűvész-trükk: átnevezés ugyanarra a nevezőre.**</li><li>• 11/12 = 11×1/12×1 = **11/12**</li><li>• 1/4 = 1×3/4×3 = **3/12**</li><li>**3) Most jöhet a művelet a számlálókkal:** 11 + 3 = **14**</li><li>**4) Nevező marad:** az eredmény (még nem biztos, hogy a legegyszerűbb alak): **14/12**</li><li>**6) Vegyes tört (ha szeretnéd):** 7/6 = **1 1/6**.</li><li>*(A vegyes tört olyan, mint egy egész pizza + még egy szelet… csak ne a monitorra csöpögtesd! 🍕)*</li></ol>"
+  },
+  {
+    "level": 2,
+    "op": "add",
+    "a": [
+      2,
+      3
+    ],
+    "b": [
+      3,
+      12
+    ],
+    "answer": [
+      11,
+      12
+    ],
+    "answer_mixed": "11/12",
+    "explanation": "<ol><li>**1) Közös nevező keresése (K.K.N.):** a 3 és 4 legkisebb közös többszöröse: **12**.</li><li>**2) Bűvész-trükk: átnevezés ugyanarra a nevezőre.**</li><li>• 2/3 = 2×4/3×4 = **8/12**</li><li>• 1/4 = 1×3/4×3 = **3/12**</li><li>**3) Most jöhet a művelet a számlálókkal:** 8 + 3 = **11**</li><li>**4) Nevező marad:** az eredmény (még nem biztos, hogy a legegyszerűbb alak): **11/12**</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 2,
+    "op": "add",
+    "a": [
+      5,
+      12
+    ],
+    "b": [
+      1,
+      3
+    ],
+    "answer": [
+      3,
+      4
+    ],
+    "answer_mixed": "3/4",
+    "explanation": "<ol><li>**1) Közös nevező keresése (K.K.N.):** a 12 és 3 legkisebb közös többszöröse: **12**.</li><li>**2) Bűvész-trükk: átnevezés ugyanarra a nevezőre.**</li><li>• 5/12 = 5×1/12×1 = **5/12**</li><li>• 1/3 = 1×4/3×4 = **4/12**</li><li>**3) Most jöhet a művelet a számlálókkal:** 5 + 4 = **9**</li><li>**4) Nevező marad:** az eredmény (még nem biztos, hogy a legegyszerűbb alak): **9/12**</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 1,
+    "op": "add",
+    "a": [
+      1,
+      5
+    ],
+    "b": [
+      3,
+      5
+    ],
+    "answer": [
+      4,
+      5
+    ],
+    "answer_mixed": "4/5",
+    "explanation": "<ol><li>**1) Közös nevező?** Szerencsénk van: mindkettőnek 5 a nevezője.</li><li>**2) Számlálók művelete:** 1 + 3 = **4**.</li><li>**3) Nevező marad:** az eredmény: **4/5**.</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 1,
+    "op": "sub",
+    "a": [
+      3,
+      6
+    ],
+    "b": [
+      1,
+      6
+    ],
+    "answer": [
+      1,
+      3
+    ],
+    "answer_mixed": "1/3",
+    "explanation": "<ol><li>**1) Közös nevező keresése (K.K.N.):** a 2 és 6 legkisebb közös többszöröse: **6**.</li><li>**2) Bűvész-trükk: átnevezés ugyanarra a nevezőre.**</li><li>• 1/2 = 1×3/2×3 = **3/6**</li><li>• 1/6 = 1×1/6×1 = **1/6**</li><li>**3) Most jöhet a művelet a számlálókkal:** 3 − 1 = **2**</li><li>**4) Nevező marad:** az eredmény (még nem biztos, hogy a legegyszerűbb alak): **2/6**</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 1,
+    "op": "sub",
+    "a": [
+      4,
+      7
+    ],
+    "b": [
+      4,
+      7
+    ],
+    "answer": [
+      0,
+      1
+    ],
+    "answer_mixed": "0/1",
+    "explanation": "<ol><li>**1) Közös nevező?** Szerencsénk van: mindkettőnek 7 a nevezője.</li><li>**2) Számlálók művelete:** 4 − 4 = **0**.</li><li>**3) Nevező marad:** az eredmény: **0/7**.</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 1,
+    "op": "add",
+    "a": [
+      1,
+      7
+    ],
+    "b": [
+      4,
+      7
+    ],
+    "answer": [
+      5,
+      7
+    ],
+    "answer_mixed": "5/7",
+    "explanation": "<ol><li>**1) Közös nevező?** Szerencsénk van: mindkettőnek 7 a nevezője.</li><li>**2) Számlálók művelete:** 1 + 4 = **5**.</li><li>**3) Nevező marad:** az eredmény: **5/7**.</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 2,
+    "op": "sub",
+    "a": [
+      11,
+      12
+    ],
+    "b": [
+      1,
+      6
+    ],
+    "answer": [
+      3,
+      4
+    ],
+    "answer_mixed": "3/4",
+    "explanation": "<ol><li>**1) Közös nevező keresése (K.K.N.):** a 12 és 6 legkisebb közös többszöröse: **12**.</li><li>**2) Bűvész-trükk: átnevezés ugyanarra a nevezőre.**</li><li>• 11/12 = 11×1/12×1 = **11/12**</li><li>• 1/6 = 1×2/6×2 = **2/12**</li><li>**3) Most jöhet a művelet a számlálókkal:** 11 − 2 = **9**</li><li>**4) Nevező marad:** az eredmény (még nem biztos, hogy a legegyszerűbb alak): **9/12**</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 1,
+    "op": "sub",
+    "a": [
+      2,
+      6
+    ],
+    "b": [
+      1,
+      6
+    ],
+    "answer": [
+      1,
+      6
+    ],
+    "answer_mixed": "1/6",
+    "explanation": "<ol><li>**1) Közös nevező keresése (K.K.N.):** a 3 és 6 legkisebb közös többszöröse: **6**.</li><li>**2) Bűvész-trükk: átnevezés ugyanarra a nevezőre.**</li><li>• 1/3 = 1×2/3×2 = **2/6**</li><li>• 1/6 = 1×1/6×1 = **1/6**</li><li>**3) Most jöhet a művelet a számlálókkal:** 2 − 1 = **1**</li><li>**4) Nevező marad:** az eredmény (még nem biztos, hogy a legegyszerűbb alak): **1/6**</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 1,
+    "op": "sub",
+    "a": [
+      6,
+      8
+    ],
+    "b": [
+      1,
+      8
+    ],
+    "answer": [
+      5,
+      8
+    ],
+    "answer_mixed": "5/8",
+    "explanation": "<ol><li>**1) Közös nevező keresése (K.K.N.):** a 4 és 8 legkisebb közös többszöröse: **8**.</li><li>**2) Bűvész-trükk: átnevezés ugyanarra a nevezőre.**</li><li>• 3/4 = 3×2/4×2 = **6/8**</li><li>• 1/8 = 1×1/8×1 = **1/8**</li><li>**3) Most jöhet a művelet a számlálókkal:** 6 − 1 = **5**</li><li>**4) Nevező marad:** az eredmény (még nem biztos, hogy a legegyszerűbb alak): **5/8**</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 1,
+    "op": "sub",
+    "a": [
+      5,
+      6
+    ],
+    "b": [
+      1,
+      6
+    ],
+    "answer": [
+      2,
+      3
+    ],
+    "answer_mixed": "2/3",
+    "explanation": "<ol><li>**1) Közös nevező?** Szerencsénk van: mindkettőnek 6 a nevezője.</li><li>**2) Számlálók művelete:** 5 − 1 = **4**.</li><li>**3) Nevező marad:** az eredmény: **4/6**.</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 1,
+    "op": "sub",
+    "a": [
+      7,
+      8
+    ],
+    "b": [
+      7,
+      8
+    ],
+    "answer": [
+      0,
+      1
+    ],
+    "answer_mixed": "0/1",
+    "explanation": "<ol><li>**1) Közös nevező?** Szerencsénk van: mindkettőnek 8 a nevezője.</li><li>**2) Számlálók művelete:** 7 − 7 = **0**.</li><li>**3) Nevező marad:** az eredmény: **0/8**.</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 1,
+    "op": "sub",
+    "a": [
+      5,
+      6
+    ],
+    "b": [
+      4,
+      6
+    ],
+    "answer": [
+      1,
+      6
+    ],
+    "answer_mixed": "1/6",
+    "explanation": "<ol><li>**1) Közös nevező keresése (K.K.N.):** a 6 és 3 legkisebb közös többszöröse: **6**.</li><li>**2) Bűvész-trükk: átnevezés ugyanarra a nevezőre.**</li><li>• 5/6 = 5×1/6×1 = **5/6**</li><li>• 2/3 = 2×2/3×2 = **4/6**</li><li>**3) Most jöhet a művelet a számlálókkal:** 5 − 4 = **1**</li><li>**4) Nevező marad:** az eredmény (még nem biztos, hogy a legegyszerűbb alak): **1/6**</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 2,
+    "op": "sub",
+    "a": [
+      3,
+      5
+    ],
+    "b": [
+      3,
+      10
+    ],
+    "answer": [
+      3,
+      10
+    ],
+    "answer_mixed": "3/10",
+    "explanation": "<ol><li>**1) Közös nevező keresése (K.K.N.):** a 5 és 10 legkisebb közös többszöröse: **10**.</li><li>**2) Bűvész-trükk: átnevezés ugyanarra a nevezőre.**</li><li>• 3/5 = 3×2/5×2 = **6/10**</li><li>• 3/10 = 3×1/10×1 = **3/10**</li><li>**3) Most jöhet a művelet a számlálókkal:** 6 − 3 = **3**</li><li>**4) Nevező marad:** az eredmény (még nem biztos, hogy a legegyszerűbb alak): **3/10**</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 2,
+    "op": "add",
+    "a": [
+      1,
+      12
+    ],
+    "b": [
+      1,
+      6
+    ],
+    "answer": [
+      1,
+      4
+    ],
+    "answer_mixed": "1/4",
+    "explanation": "<ol><li>**1) Közös nevező keresése (K.K.N.):** a 12 és 6 legkisebb közös többszöröse: **12**.</li><li>**2) Bűvész-trükk: átnevezés ugyanarra a nevezőre.**</li><li>• 1/12 = 1×1/12×1 = **1/12**</li><li>• 1/6 = 1×2/6×2 = **2/12**</li><li>**3) Most jöhet a művelet a számlálókkal:** 1 + 2 = **3**</li><li>**4) Nevező marad:** az eredmény (még nem biztos, hogy a legegyszerűbb alak): **3/12**</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 1,
+    "op": "add",
+    "a": [
+      2,
+      5
+    ],
+    "b": [
+      2,
+      5
+    ],
+    "answer": [
+      4,
+      5
+    ],
+    "answer_mixed": "4/5",
+    "explanation": "<ol><li>**1) Közös nevező?** Szerencsénk van: mindkettőnek 5 a nevezője.</li><li>**2) Számlálók művelete:** 2 + 2 = **4**.</li><li>**3) Nevező marad:** az eredmény: **4/5**.</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 1,
+    "op": "sub",
+    "a": [
+      6,
+      8
+    ],
+    "b": [
+      3,
+      8
+    ],
+    "answer": [
+      3,
+      8
+    ],
+    "answer_mixed": "3/8",
+    "explanation": "<ol><li>**1) Közös nevező keresése (K.K.N.):** a 4 és 8 legkisebb közös többszöröse: **8**.</li><li>**2) Bűvész-trükk: átnevezés ugyanarra a nevezőre.**</li><li>• 3/4 = 3×2/4×2 = **6/8**</li><li>• 3/8 = 3×1/8×1 = **3/8**</li><li>**3) Most jöhet a művelet a számlálókkal:** 6 − 3 = **3**</li><li>**4) Nevező marad:** az eredmény (még nem biztos, hogy a legegyszerűbb alak): **3/8**</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 1,
+    "op": "add",
+    "a": [
+      2,
+      7
+    ],
+    "b": [
+      4,
+      7
+    ],
+    "answer": [
+      6,
+      7
+    ],
+    "answer_mixed": "6/7",
+    "explanation": "<ol><li>**1) Közös nevező?** Szerencsénk van: mindkettőnek 7 a nevezője.</li><li>**2) Számlálók művelete:** 2 + 4 = **6**.</li><li>**3) Nevező marad:** az eredmény: **6/7**.</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 1,
+    "op": "sub",
+    "a": [
+      4,
+      7
+    ],
+    "b": [
+      1,
+      7
+    ],
+    "answer": [
+      3,
+      7
+    ],
+    "answer_mixed": "3/7",
+    "explanation": "<ol><li>**1) Közös nevező?** Szerencsénk van: mindkettőnek 7 a nevezője.</li><li>**2) Számlálók művelete:** 4 − 1 = **3**.</li><li>**3) Nevező marad:** az eredmény: **3/7**.</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 2,
+    "op": "add",
+    "a": [
+      4,
+      5
+    ],
+    "b": [
+      6,
+      10
+    ],
+    "answer": [
+      7,
+      5
+    ],
+    "answer_mixed": "1 2/5",
+    "explanation": "<ol><li>**1) Közös nevező?** Szerencsénk van: mindkettőnek 5 a nevezője.</li><li>**2) Számlálók művelete:** 4 + 3 = **7**.</li><li>**3) Nevező marad:** az eredmény: **7/5**.</li><li>**6) Vegyes tört (ha szeretnéd):** 7/5 = **1 2/5**.</li><li>*(A vegyes tört olyan, mint egy egész pizza + még egy szelet… csak ne a monitorra csöpögtesd! 🍕)*</li></ol>"
+  },
+  {
+    "level": 1,
+    "op": "sub",
+    "a": [
+      2,
+      3
+    ],
+    "b": [
+      2,
+      3
+    ],
+    "answer": [
+      0,
+      1
+    ],
+    "answer_mixed": "0/1",
+    "explanation": "<ol><li>**1) Közös nevező?** Szerencsénk van: mindkettőnek 3 a nevezője.</li><li>**2) Számlálók művelete:** 2 − 2 = **0**.</li><li>**3) Nevező marad:** az eredmény: **0/3**.</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 2,
+    "op": "add",
+    "a": [
+      2,
+      3
+    ],
+    "b": [
+      3,
+      6
+    ],
+    "answer": [
+      7,
+      6
+    ],
+    "answer_mixed": "1 1/6",
+    "explanation": "<ol><li>**1) Közös nevező keresése (K.K.N.):** a 3 és 2 legkisebb közös többszöröse: **6**.</li><li>**2) Bűvész-trükk: átnevezés ugyanarra a nevezőre.**</li><li>• 2/3 = 2×2/3×2 = **4/6**</li><li>• 1/2 = 1×3/2×3 = **3/6**</li><li>**3) Most jöhet a művelet a számlálókkal:** 4 + 3 = **7**</li><li>**4) Nevező marad:** az eredmény (még nem biztos, hogy a legegyszerűbb alak): **7/6**</li><li>**6) Vegyes tört (ha szeretnéd):** 7/6 = **1 1/6**.</li><li>*(A vegyes tört olyan, mint egy egész pizza + még egy szelet… csak ne a monitorra csöpögtesd! 🍕)*</li></ol>"
+  },
+  {
+    "level": 2,
+    "op": "add",
+    "a": [
+      9,
+      10
+    ],
+    "b": [
+      2,
+      5
+    ],
+    "answer": [
+      13,
+      10
+    ],
+    "answer_mixed": "1 3/10",
+    "explanation": "<ol><li>**1) Közös nevező keresése (K.K.N.):** a 10 és 5 legkisebb közös többszöröse: **10**.</li><li>**2) Bűvész-trükk: átnevezés ugyanarra a nevezőre.**</li><li>• 9/10 = 9×1/10×1 = **9/10**</li><li>• 2/5 = 2×2/5×2 = **4/10**</li><li>**3) Most jöhet a művelet a számlálókkal:** 9 + 4 = **13**</li><li>**4) Nevező marad:** az eredmény (még nem biztos, hogy a legegyszerűbb alak): **13/10**</li><li>**6) Vegyes tört (ha szeretnéd):** 13/10 = **1 3/10**.</li><li>*(A vegyes tört olyan, mint egy egész pizza + még egy szelet… csak ne a monitorra csöpögtesd! 🍕)*</li></ol>"
+  },
+  {
+    "level": 1,
+    "op": "add",
+    "a": [
+      1,
+      5
+    ],
+    "b": [
+      2,
+      5
+    ],
+    "answer": [
+      3,
+      5
+    ],
+    "answer_mixed": "3/5",
+    "explanation": "<ol><li>**1) Közös nevező?** Szerencsénk van: mindkettőnek 5 a nevezője.</li><li>**2) Számlálók művelete:** 1 + 2 = **3**.</li><li>**3) Nevező marad:** az eredmény: **3/5**.</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 1,
+    "op": "add",
+    "a": [
+      1,
+      6
+    ],
+    "b": [
+      2,
+      6
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "answer_mixed": "1/2",
+    "explanation": "<ol><li>**1) Közös nevező keresése (K.K.N.):** a 6 és 3 legkisebb közös többszöröse: **6**.</li><li>**2) Bűvész-trükk: átnevezés ugyanarra a nevezőre.**</li><li>• 1/6 = 1×1/6×1 = **1/6**</li><li>• 1/3 = 1×2/3×2 = **2/6**</li><li>**3) Most jöhet a művelet a számlálókkal:** 1 + 2 = **3**</li><li>**4) Nevező marad:** az eredmény (még nem biztos, hogy a legegyszerűbb alak): **3/6**</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 1,
+    "op": "add",
+    "a": [
+      1,
+      8
+    ],
+    "b": [
+      2,
+      8
+    ],
+    "answer": [
+      3,
+      8
+    ],
+    "answer_mixed": "3/8",
+    "explanation": "<ol><li>**1) Közös nevező keresése (K.K.N.):** a 8 és 4 legkisebb közös többszöröse: **8**.</li><li>**2) Bűvész-trükk: átnevezés ugyanarra a nevezőre.**</li><li>• 1/8 = 1×1/8×1 = **1/8**</li><li>• 1/4 = 1×2/4×2 = **2/8**</li><li>**3) Most jöhet a művelet a számlálókkal:** 1 + 2 = **3**</li><li>**4) Nevező marad:** az eredmény (még nem biztos, hogy a legegyszerűbb alak): **3/8**</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 2,
+    "op": "add",
+    "a": [
+      5,
+      8
+    ],
+    "b": [
+      1,
+      2
+    ],
+    "answer": [
+      9,
+      8
+    ],
+    "answer_mixed": "1 1/8",
+    "explanation": "<ol><li>**1) Közös nevező keresése (K.K.N.):** a 8 és 2 legkisebb közös többszöröse: **8**.</li><li>**2) Bűvész-trükk: átnevezés ugyanarra a nevezőre.**</li><li>• 5/8 = 5×1/8×1 = **5/8**</li><li>• 1/2 = 1×4/2×4 = **4/8**</li><li>**3) Most jöhet a művelet a számlálókkal:** 5 + 4 = **9**</li><li>**4) Nevező marad:** az eredmény (még nem biztos, hogy a legegyszerűbb alak): **9/8**</li><li>**6) Vegyes tört (ha szeretnéd):** 9/8 = **1 1/8**.</li><li>*(A vegyes tört olyan, mint egy egész pizza + még egy szelet… csak ne a monitorra csöpögtesd! 🍕)*</li></ol>"
+  },
+  {
+    "level": 2,
+    "op": "sub",
+    "a": [
+      11,
+      12
+    ],
+    "b": [
+      5,
+      6
+    ],
+    "answer": [
+      1,
+      12
+    ],
+    "answer_mixed": "1/12",
+    "explanation": "<ol><li>**1) Közös nevező keresése (K.K.N.):** a 12 és 6 legkisebb közös többszöröse: **12**.</li><li>**2) Bűvész-trükk: átnevezés ugyanarra a nevezőre.**</li><li>• 11/12 = 11×1/12×1 = **11/12**</li><li>• 5/6 = 5×2/6×2 = **10/12**</li><li>**3) Most jöhet a művelet a számlálókkal:** 11 − 10 = **1**</li><li>**4) Nevező marad:** az eredmény (még nem biztos, hogy a legegyszerűbb alak): **1/12**</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 2,
+    "op": "add",
+    "a": [
+      1,
+      2
+    ],
+    "b": [
+      5,
+      6
+    ],
+    "answer": [
+      4,
+      3
+    ],
+    "answer_mixed": "1 1/3",
+    "explanation": "<ol><li>**1) Közös nevező keresése (K.K.N.):** a 2 és 6 legkisebb közös többszöröse: **6**.</li><li>**2) Bűvész-trükk: átnevezés ugyanarra a nevezőre.**</li><li>• 1/2 = 1×3/2×3 = **3/6**</li><li>• 5/6 = 5×1/6×1 = **5/6**</li><li>**3) Most jöhet a művelet a számlálókkal:** 3 + 5 = **8**</li><li>**4) Nevező marad:** az eredmény (még nem biztos, hogy a legegyszerűbb alak): **8/6**</li><li>**6) Vegyes tört (ha szeretnéd):** 4/3 = **1 1/3**.</li><li>*(A vegyes tört olyan, mint egy egész pizza + még egy szelet… csak ne a monitorra csöpögtesd! 🍕)*</li></ol>"
+  },
+  {
+    "level": 1,
+    "op": "sub",
+    "a": [
+      3,
+      8
+    ],
+    "b": [
+      3,
+      8
+    ],
+    "answer": [
+      0,
+      1
+    ],
+    "answer_mixed": "0/1",
+    "explanation": "<ol><li>**1) Közös nevező?** Szerencsénk van: mindkettőnek 8 a nevezője.</li><li>**2) Számlálók művelete:** 3 − 3 = **0**.</li><li>**3) Nevező marad:** az eredmény: **0/8**.</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 2,
+    "op": "add",
+    "a": [
+      3,
+      4
+    ],
+    "b": [
+      2,
+      12
+    ],
+    "answer": [
+      11,
+      12
+    ],
+    "answer_mixed": "11/12",
+    "explanation": "<ol><li>**1) Közös nevező keresése (K.K.N.):** a 4 és 6 legkisebb közös többszöröse: **12**.</li><li>**2) Bűvész-trükk: átnevezés ugyanarra a nevezőre.**</li><li>• 3/4 = 3×3/4×3 = **9/12**</li><li>• 1/6 = 1×2/6×2 = **2/12**</li><li>**3) Most jöhet a művelet a számlálókkal:** 9 + 2 = **11**</li><li>**4) Nevező marad:** az eredmény (még nem biztos, hogy a legegyszerűbb alak): **11/12**</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 1,
+    "op": "sub",
+    "a": [
+      4,
+      5
+    ],
+    "b": [
+      1,
+      5
+    ],
+    "answer": [
+      3,
+      5
+    ],
+    "answer_mixed": "3/5",
+    "explanation": "<ol><li>**1) Közös nevező?** Szerencsénk van: mindkettőnek 5 a nevezője.</li><li>**2) Számlálók művelete:** 4 − 1 = **3**.</li><li>**3) Nevező marad:** az eredmény: **3/5**.</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 1,
+    "op": "sub",
+    "a": [
+      4,
+      8
+    ],
+    "b": [
+      1,
+      8
+    ],
+    "answer": [
+      3,
+      8
+    ],
+    "answer_mixed": "3/8",
+    "explanation": "<ol><li>**1) Közös nevező keresése (K.K.N.):** a 2 és 8 legkisebb közös többszöröse: **8**.</li><li>**2) Bűvész-trükk: átnevezés ugyanarra a nevezőre.**</li><li>• 1/2 = 1×4/2×4 = **4/8**</li><li>• 1/8 = 1×1/8×1 = **1/8**</li><li>**3) Most jöhet a művelet a számlálókkal:** 4 − 1 = **3**</li><li>**4) Nevező marad:** az eredmény (még nem biztos, hogy a legegyszerűbb alak): **3/8**</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 2,
+    "op": "add",
+    "a": [
+      1,
+      4
+    ],
+    "b": [
+      2,
+      12
+    ],
+    "answer": [
+      5,
+      12
+    ],
+    "answer_mixed": "5/12",
+    "explanation": "<ol><li>**1) Közös nevező keresése (K.K.N.):** a 4 és 6 legkisebb közös többszöröse: **12**.</li><li>**2) Bűvész-trükk: átnevezés ugyanarra a nevezőre.**</li><li>• 1/4 = 1×3/4×3 = **3/12**</li><li>• 1/6 = 1×2/6×2 = **2/12**</li><li>**3) Most jöhet a művelet a számlálókkal:** 3 + 2 = **5**</li><li>**4) Nevező marad:** az eredmény (még nem biztos, hogy a legegyszerűbb alak): **5/12**</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 2,
+    "op": "sub",
+    "a": [
+      1,
+      6
+    ],
+    "b": [
+      1,
+      12
+    ],
+    "answer": [
+      1,
+      12
+    ],
+    "answer_mixed": "1/12",
+    "explanation": "<ol><li>**1) Közös nevező keresése (K.K.N.):** a 6 és 12 legkisebb közös többszöröse: **12**.</li><li>**2) Bűvész-trükk: átnevezés ugyanarra a nevezőre.**</li><li>• 1/6 = 1×2/6×2 = **2/12**</li><li>• 1/12 = 1×1/12×1 = **1/12**</li><li>**3) Most jöhet a művelet a számlálókkal:** 2 − 1 = **1**</li><li>**4) Nevező marad:** az eredmény (még nem biztos, hogy a legegyszerűbb alak): **1/12**</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 2,
+    "op": "add",
+    "a": [
+      1,
+      4
+    ],
+    "b": [
+      5,
+      12
+    ],
+    "answer": [
+      2,
+      3
+    ],
+    "answer_mixed": "2/3",
+    "explanation": "<ol><li>**1) Közös nevező keresése (K.K.N.):** a 4 és 12 legkisebb közös többszöröse: **12**.</li><li>**2) Bűvész-trükk: átnevezés ugyanarra a nevezőre.**</li><li>• 1/4 = 1×3/4×3 = **3/12**</li><li>• 5/12 = 5×1/12×1 = **5/12**</li><li>**3) Most jöhet a művelet a számlálókkal:** 3 + 5 = **8**</li><li>**4) Nevező marad:** az eredmény (még nem biztos, hogy a legegyszerűbb alak): **8/12**</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 1,
+    "op": "add",
+    "a": [
+      1,
+      7
+    ],
+    "b": [
+      5,
+      7
+    ],
+    "answer": [
+      6,
+      7
+    ],
+    "answer_mixed": "6/7",
+    "explanation": "<ol><li>**1) Közös nevező?** Szerencsénk van: mindkettőnek 7 a nevezője.</li><li>**2) Számlálók művelete:** 1 + 5 = **6**.</li><li>**3) Nevező marad:** az eredmény: **6/7**.</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 2,
+    "op": "sub",
+    "a": [
+      9,
+      10
+    ],
+    "b": [
+      2,
+      5
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "answer_mixed": "1/2",
+    "explanation": "<ol><li>**1) Közös nevező keresése (K.K.N.):** a 10 és 5 legkisebb közös többszöröse: **10**.</li><li>**2) Bűvész-trükk: átnevezés ugyanarra a nevezőre.**</li><li>• 9/10 = 9×1/10×1 = **9/10**</li><li>• 2/5 = 2×2/5×2 = **4/10**</li><li>**3) Most jöhet a művelet a számlálókkal:** 9 − 4 = **5**</li><li>**4) Nevező marad:** az eredmény (még nem biztos, hogy a legegyszerűbb alak): **5/10**</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 2,
+    "op": "add",
+    "a": [
+      7,
+      12
+    ],
+    "b": [
+      1,
+      3
+    ],
+    "answer": [
+      11,
+      12
+    ],
+    "answer_mixed": "11/12",
+    "explanation": "<ol><li>**1) Közös nevező keresése (K.K.N.):** a 12 és 3 legkisebb közös többszöröse: **12**.</li><li>**2) Bűvész-trükk: átnevezés ugyanarra a nevezőre.**</li><li>• 7/12 = 7×1/12×1 = **7/12**</li><li>• 1/3 = 1×4/3×4 = **4/12**</li><li>**3) Most jöhet a művelet a számlálókkal:** 7 + 4 = **11**</li><li>**4) Nevező marad:** az eredmény (még nem biztos, hogy a legegyszerűbb alak): **11/12**</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 1,
+    "op": "add",
+    "a": [
+      2,
+      7
+    ],
+    "b": [
+      2,
+      7
+    ],
+    "answer": [
+      4,
+      7
+    ],
+    "answer_mixed": "4/7",
+    "explanation": "<ol><li>**1) Közös nevező?** Szerencsénk van: mindkettőnek 7 a nevezője.</li><li>**2) Számlálók művelete:** 2 + 2 = **4**.</li><li>**3) Nevező marad:** az eredmény: **4/7**.</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 2,
+    "op": "add",
+    "a": [
+      3,
+      4
+    ],
+    "b": [
+      3,
+      8
+    ],
+    "answer": [
+      9,
+      8
+    ],
+    "answer_mixed": "1 1/8",
+    "explanation": "<ol><li>**1) Közös nevező keresése (K.K.N.):** a 4 és 8 legkisebb közös többszöröse: **8**.</li><li>**2) Bűvész-trükk: átnevezés ugyanarra a nevezőre.**</li><li>• 3/4 = 3×2/4×2 = **6/8**</li><li>• 3/8 = 3×1/8×1 = **3/8**</li><li>**3) Most jöhet a művelet a számlálókkal:** 6 + 3 = **9**</li><li>**4) Nevező marad:** az eredmény (még nem biztos, hogy a legegyszerűbb alak): **9/8**</li><li>**6) Vegyes tört (ha szeretnéd):** 9/8 = **1 1/8**.</li><li>*(A vegyes tört olyan, mint egy egész pizza + még egy szelet… csak ne a monitorra csöpögtesd! 🍕)*</li></ol>"
+  },
+  {
+    "level": 2,
+    "op": "add",
+    "a": [
+      1,
+      2
+    ],
+    "b": [
+      3,
+      4
+    ],
+    "answer": [
+      5,
+      4
+    ],
+    "answer_mixed": "1 1/4",
+    "explanation": "<ol><li>**1) Közös nevező keresése (K.K.N.):** a 2 és 4 legkisebb közös többszöröse: **4**.</li><li>**2) Bűvész-trükk: átnevezés ugyanarra a nevezőre.**</li><li>• 1/2 = 1×2/2×2 = **2/4**</li><li>• 3/4 = 3×1/4×1 = **3/4**</li><li>**3) Most jöhet a művelet a számlálókkal:** 2 + 3 = **5**</li><li>**4) Nevező marad:** az eredmény (még nem biztos, hogy a legegyszerűbb alak): **5/4**</li><li>**6) Vegyes tört (ha szeretnéd):** 5/4 = **1 1/4**.</li><li>*(A vegyes tört olyan, mint egy egész pizza + még egy szelet… csak ne a monitorra csöpögtesd! 🍕)*</li></ol>"
+  },
+  {
+    "level": 1,
+    "op": "sub",
+    "a": [
+      4,
+      5
+    ],
+    "b": [
+      2,
+      5
+    ],
+    "answer": [
+      2,
+      5
+    ],
+    "answer_mixed": "2/5",
+    "explanation": "<ol><li>**1) Közös nevező?** Szerencsénk van: mindkettőnek 5 a nevezője.</li><li>**2) Számlálók művelete:** 4 − 2 = **2**.</li><li>**3) Nevező marad:** az eredmény: **2/5**.</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 2,
+    "op": "add",
+    "a": [
+      1,
+      5
+    ],
+    "b": [
+      3,
+      10
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "answer_mixed": "1/2",
+    "explanation": "<ol><li>**1) Közös nevező keresése (K.K.N.):** a 5 és 10 legkisebb közös többszöröse: **10**.</li><li>**2) Bűvész-trükk: átnevezés ugyanarra a nevezőre.**</li><li>• 1/5 = 1×2/5×2 = **2/10**</li><li>• 3/10 = 3×1/10×1 = **3/10**</li><li>**3) Most jöhet a művelet a számlálókkal:** 2 + 3 = **5**</li><li>**4) Nevező marad:** az eredmény (még nem biztos, hogy a legegyszerűbb alak): **5/10**</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 2,
+    "op": "sub",
+    "a": [
+      2,
+      3
+    ],
+    "b": [
+      5,
+      9
+    ],
+    "answer": [
+      1,
+      9
+    ],
+    "answer_mixed": "1/9",
+    "explanation": "<ol><li>**1) Közös nevező keresése (K.K.N.):** a 3 és 9 legkisebb közös többszöröse: **9**.</li><li>**2) Bűvész-trükk: átnevezés ugyanarra a nevezőre.**</li><li>• 2/3 = 2×3/3×3 = **6/9**</li><li>• 5/9 = 5×1/9×1 = **5/9**</li><li>**3) Most jöhet a művelet a számlálókkal:** 6 − 5 = **1**</li><li>**4) Nevező marad:** az eredmény (még nem biztos, hogy a legegyszerűbb alak): **1/9**</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 1,
+    "op": "add",
+    "a": [
+      4,
+      7
+    ],
+    "b": [
+      1,
+      7
+    ],
+    "answer": [
+      5,
+      7
+    ],
+    "answer_mixed": "5/7",
+    "explanation": "<ol><li>**1) Közös nevező?** Szerencsénk van: mindkettőnek 7 a nevezője.</li><li>**2) Számlálók művelete:** 4 + 1 = **5**.</li><li>**3) Nevező marad:** az eredmény: **5/7**.</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 1,
+    "op": "add",
+    "a": [
+      1,
+      4
+    ],
+    "b": [
+      3,
+      4
+    ],
+    "answer": [
+      1,
+      1
+    ],
+    "answer_mixed": "1",
+    "explanation": "<ol><li>**1) Közös nevező?** Szerencsénk van: mindkettőnek 4 a nevezője.</li><li>**2) Számlálók művelete:** 1 + 3 = **4**.</li><li>**3) Nevező marad:** az eredmény: **4/4**.</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 2,
+    "op": "sub",
+    "a": [
+      9,
+      10
+    ],
+    "b": [
+      4,
+      5
+    ],
+    "answer": [
+      1,
+      10
+    ],
+    "answer_mixed": "1/10",
+    "explanation": "<ol><li>**1) Közös nevező keresése (K.K.N.):** a 10 és 5 legkisebb közös többszöröse: **10**.</li><li>**2) Bűvész-trükk: átnevezés ugyanarra a nevezőre.**</li><li>• 9/10 = 9×1/10×1 = **9/10**</li><li>• 4/5 = 4×2/5×2 = **8/10**</li><li>**3) Most jöhet a művelet a számlálókkal:** 9 − 8 = **1**</li><li>**4) Nevező marad:** az eredmény (még nem biztos, hogy a legegyszerűbb alak): **1/10**</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 2,
+    "op": "sub",
+    "a": [
+      5,
+      6
+    ],
+    "b": [
+      1,
+      12
+    ],
+    "answer": [
+      3,
+      4
+    ],
+    "answer_mixed": "3/4",
+    "explanation": "<ol><li>**1) Közös nevező keresése (K.K.N.):** a 6 és 12 legkisebb közös többszöröse: **12**.</li><li>**2) Bűvész-trükk: átnevezés ugyanarra a nevezőre.**</li><li>• 5/6 = 5×2/6×2 = **10/12**</li><li>• 1/12 = 1×1/12×1 = **1/12**</li><li>**3) Most jöhet a művelet a számlálókkal:** 10 − 1 = **9**</li><li>**4) Nevező marad:** az eredmény (még nem biztos, hogy a legegyszerűbb alak): **9/12**</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 1,
+    "op": "sub",
+    "a": [
+      1,
+      4
+    ],
+    "b": [
+      1,
+      4
+    ],
+    "answer": [
+      0,
+      1
+    ],
+    "answer_mixed": "0/1",
+    "explanation": "<ol><li>**1) Közös nevező?** Szerencsénk van: mindkettőnek 4 a nevezője.</li><li>**2) Számlálók művelete:** 1 − 1 = **0**.</li><li>**3) Nevező marad:** az eredmény: **0/4**.</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 1,
+    "op": "sub",
+    "a": [
+      5,
+      7
+    ],
+    "b": [
+      2,
+      7
+    ],
+    "answer": [
+      3,
+      7
+    ],
+    "answer_mixed": "3/7",
+    "explanation": "<ol><li>**1) Közös nevező?** Szerencsénk van: mindkettőnek 7 a nevezője.</li><li>**2) Számlálók művelete:** 5 − 2 = **3**.</li><li>**3) Nevező marad:** az eredmény: **3/7**.</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 2,
+    "op": "sub",
+    "a": [
+      3,
+      4
+    ],
+    "b": [
+      7,
+      12
+    ],
+    "answer": [
+      1,
+      6
+    ],
+    "answer_mixed": "1/6",
+    "explanation": "<ol><li>**1) Közös nevező keresése (K.K.N.):** a 4 és 12 legkisebb közös többszöröse: **12**.</li><li>**2) Bűvész-trükk: átnevezés ugyanarra a nevezőre.**</li><li>• 3/4 = 3×3/4×3 = **9/12**</li><li>• 7/12 = 7×1/12×1 = **7/12**</li><li>**3) Most jöhet a művelet a számlálókkal:** 9 − 7 = **2**</li><li>**4) Nevező marad:** az eredmény (még nem biztos, hogy a legegyszerűbb alak): **2/12**</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 2,
+    "op": "sub",
+    "a": [
+      7,
+      9
+    ],
+    "b": [
+      2,
+      3
+    ],
+    "answer": [
+      1,
+      9
+    ],
+    "answer_mixed": "1/9",
+    "explanation": "<ol><li>**1) Közös nevező keresése (K.K.N.):** a 9 és 3 legkisebb közös többszöröse: **9**.</li><li>**2) Bűvész-trükk: átnevezés ugyanarra a nevezőre.**</li><li>• 7/9 = 7×1/9×1 = **7/9**</li><li>• 2/3 = 2×3/3×3 = **6/9**</li><li>**3) Most jöhet a művelet a számlálókkal:** 7 − 6 = **1**</li><li>**4) Nevező marad:** az eredmény (még nem biztos, hogy a legegyszerűbb alak): **1/9**</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 1,
+    "op": "sub",
+    "a": [
+      7,
+      8
+    ],
+    "b": [
+      3,
+      8
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "answer_mixed": "1/2",
+    "explanation": "<ol><li>**1) Közös nevező?** Szerencsénk van: mindkettőnek 8 a nevezője.</li><li>**2) Számlálók művelete:** 7 − 3 = **4**.</li><li>**3) Nevező marad:** az eredmény: **4/8**.</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 1,
+    "op": "add",
+    "a": [
+      2,
+      5
+    ],
+    "b": [
+      3,
+      5
+    ],
+    "answer": [
+      1,
+      1
+    ],
+    "answer_mixed": "1",
+    "explanation": "<ol><li>**1) Közös nevező?** Szerencsénk van: mindkettőnek 5 a nevezője.</li><li>**2) Számlálók művelete:** 2 + 3 = **5**.</li><li>**3) Nevező marad:** az eredmény: **5/5**.</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 1,
+    "op": "sub",
+    "a": [
+      3,
+      4
+    ],
+    "b": [
+      3,
+      4
+    ],
+    "answer": [
+      0,
+      1
+    ],
+    "answer_mixed": "0/1",
+    "explanation": "<ol><li>**1) Közös nevező?** Szerencsénk van: mindkettőnek 4 a nevezője.</li><li>**2) Számlálók művelete:** 3 − 3 = **0**.</li><li>**3) Nevező marad:** az eredmény: **0/4**.</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 2,
+    "op": "sub",
+    "a": [
+      1,
+      2
+    ],
+    "b": [
+      1,
+      10
+    ],
+    "answer": [
+      2,
+      5
+    ],
+    "answer_mixed": "2/5",
+    "explanation": "<ol><li>**1) Közös nevező keresése (K.K.N.):** a 2 és 10 legkisebb közös többszöröse: **10**.</li><li>**2) Bűvész-trükk: átnevezés ugyanarra a nevezőre.**</li><li>• 1/2 = 1×5/2×5 = **5/10**</li><li>• 1/10 = 1×1/10×1 = **1/10**</li><li>**3) Most jöhet a művelet a számlálókkal:** 5 − 1 = **4**</li><li>**4) Nevező marad:** az eredmény (még nem biztos, hogy a legegyszerűbb alak): **4/10**</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 1,
+    "op": "add",
+    "a": [
+      3,
+      8
+    ],
+    "b": [
+      5,
+      8
+    ],
+    "answer": [
+      1,
+      1
+    ],
+    "answer_mixed": "1",
+    "explanation": "<ol><li>**1) Közös nevező?** Szerencsénk van: mindkettőnek 8 a nevezője.</li><li>**2) Számlálók művelete:** 3 + 5 = **8**.</li><li>**3) Nevező marad:** az eredmény: **8/8**.</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 1,
+    "op": "add",
+    "a": [
+      3,
+      6
+    ],
+    "b": [
+      2,
+      6
+    ],
+    "answer": [
+      5,
+      6
+    ],
+    "answer_mixed": "5/6",
+    "explanation": "<ol><li>**1) Közös nevező keresése (K.K.N.):** a 2 és 3 legkisebb közös többszöröse: **6**.</li><li>**2) Bűvész-trükk: átnevezés ugyanarra a nevezőre.**</li><li>• 1/2 = 1×3/2×3 = **3/6**</li><li>• 1/3 = 1×2/3×2 = **2/6**</li><li>**3) Most jöhet a művelet a számlálókkal:** 3 + 2 = **5**</li><li>**4) Nevező marad:** az eredmény (még nem biztos, hogy a legegyszerűbb alak): **5/6**</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 2,
+    "op": "sub",
+    "a": [
+      7,
+      12
+    ],
+    "b": [
+      1,
+      4
+    ],
+    "answer": [
+      1,
+      3
+    ],
+    "answer_mixed": "1/3",
+    "explanation": "<ol><li>**1) Közös nevező keresése (K.K.N.):** a 12 és 4 legkisebb közös többszöröse: **12**.</li><li>**2) Bűvész-trükk: átnevezés ugyanarra a nevezőre.**</li><li>• 7/12 = 7×1/12×1 = **7/12**</li><li>• 1/4 = 1×3/4×3 = **3/12**</li><li>**3) Most jöhet a művelet a számlálókkal:** 7 − 3 = **4**</li><li>**4) Nevező marad:** az eredmény (még nem biztos, hogy a legegyszerűbb alak): **4/12**</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 1,
+    "op": "add",
+    "a": [
+      2,
+      5
+    ],
+    "b": [
+      1,
+      5
+    ],
+    "answer": [
+      3,
+      5
+    ],
+    "answer_mixed": "3/5",
+    "explanation": "<ol><li>**1) Közös nevező?** Szerencsénk van: mindkettőnek 5 a nevezője.</li><li>**2) Számlálók művelete:** 2 + 1 = **3**.</li><li>**3) Nevező marad:** az eredmény: **3/5**.</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 2,
+    "op": "sub",
+    "a": [
+      3,
+      10
+    ],
+    "b": [
+      1,
+      5
+    ],
+    "answer": [
+      1,
+      10
+    ],
+    "answer_mixed": "1/10",
+    "explanation": "<ol><li>**1) Közös nevező keresése (K.K.N.):** a 10 és 5 legkisebb közös többszöröse: **10**.</li><li>**2) Bűvész-trükk: átnevezés ugyanarra a nevezőre.**</li><li>• 3/10 = 3×1/10×1 = **3/10**</li><li>• 1/5 = 1×2/5×2 = **2/10**</li><li>**3) Most jöhet a művelet a számlálókkal:** 3 − 2 = **1**</li><li>**4) Nevező marad:** az eredmény (még nem biztos, hogy a legegyszerűbb alak): **1/10**</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 2,
+    "op": "sub",
+    "a": [
+      1,
+      4
+    ],
+    "b": [
+      2,
+      12
+    ],
+    "answer": [
+      1,
+      12
+    ],
+    "answer_mixed": "1/12",
+    "explanation": "<ol><li>**1) Közös nevező keresése (K.K.N.):** a 4 és 6 legkisebb közös többszöröse: **12**.</li><li>**2) Bűvész-trükk: átnevezés ugyanarra a nevezőre.**</li><li>• 1/4 = 1×3/4×3 = **3/12**</li><li>• 1/6 = 1×2/6×2 = **2/12**</li><li>**3) Most jöhet a művelet a számlálókkal:** 3 − 2 = **1**</li><li>**4) Nevező marad:** az eredmény (még nem biztos, hogy a legegyszerűbb alak): **1/12**</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 1,
+    "op": "add",
+    "a": [
+      2,
+      6
+    ],
+    "b": [
+      3,
+      6
+    ],
+    "answer": [
+      5,
+      6
+    ],
+    "answer_mixed": "5/6",
+    "explanation": "<ol><li>**1) Közös nevező keresése (K.K.N.):** a 3 és 2 legkisebb közös többszöröse: **6**.</li><li>**2) Bűvész-trükk: átnevezés ugyanarra a nevezőre.**</li><li>• 1/3 = 1×2/3×2 = **2/6**</li><li>• 1/2 = 1×3/2×3 = **3/6**</li><li>**3) Most jöhet a művelet a számlálókkal:** 2 + 3 = **5**</li><li>**4) Nevező marad:** az eredmény (még nem biztos, hogy a legegyszerűbb alak): **5/6**</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 1,
+    "op": "add",
+    "a": [
+      6,
+      7
+    ],
+    "b": [
+      1,
+      7
+    ],
+    "answer": [
+      1,
+      1
+    ],
+    "answer_mixed": "1",
+    "explanation": "<ol><li>**1) Közös nevező?** Szerencsénk van: mindkettőnek 7 a nevezője.</li><li>**2) Számlálók művelete:** 6 + 1 = **7**.</li><li>**3) Nevező marad:** az eredmény: **7/7**.</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 2,
+    "op": "sub",
+    "a": [
+      1,
+      3
+    ],
+    "b": [
+      2,
+      9
+    ],
+    "answer": [
+      1,
+      9
+    ],
+    "answer_mixed": "1/9",
+    "explanation": "<ol><li>**1) Közös nevező keresése (K.K.N.):** a 3 és 9 legkisebb közös többszöröse: **9**.</li><li>**2) Bűvész-trükk: átnevezés ugyanarra a nevezőre.**</li><li>• 1/3 = 1×3/3×3 = **3/9**</li><li>• 2/9 = 2×1/9×1 = **2/9**</li><li>**3) Most jöhet a művelet a számlálókkal:** 3 − 2 = **1**</li><li>**4) Nevező marad:** az eredmény (még nem biztos, hogy a legegyszerűbb alak): **1/9**</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 1,
+    "op": "add",
+    "a": [
+      3,
+      8
+    ],
+    "b": [
+      4,
+      8
+    ],
+    "answer": [
+      7,
+      8
+    ],
+    "answer_mixed": "7/8",
+    "explanation": "<ol><li>**1) Közös nevező keresése (K.K.N.):** a 8 és 2 legkisebb közös többszöröse: **8**.</li><li>**2) Bűvész-trükk: átnevezés ugyanarra a nevezőre.**</li><li>• 3/8 = 3×1/8×1 = **3/8**</li><li>• 1/2 = 1×4/2×4 = **4/8**</li><li>**3) Most jöhet a művelet a számlálókkal:** 3 + 4 = **7**</li><li>**4) Nevező marad:** az eredmény (még nem biztos, hogy a legegyszerűbb alak): **7/8**</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  },
+  {
+    "level": 2,
+    "op": "sub",
+    "a": [
+      9,
+      10
+    ],
+    "b": [
+      1,
+      2
+    ],
+    "answer": [
+      2,
+      5
+    ],
+    "answer_mixed": "2/5",
+    "explanation": "<ol><li>**1) Közös nevező keresése (K.K.N.):** a 10 és 2 legkisebb közös többszöröse: **10**.</li><li>**2) Bűvész-trükk: átnevezés ugyanarra a nevezőre.**</li><li>• 9/10 = 9×1/10×1 = **9/10**</li><li>• 1/2 = 1×5/2×5 = **5/10**</li><li>**3) Most jöhet a művelet a számlálókkal:** 9 − 5 = **4**</li><li>**4) Nevező marad:** az eredmény (még nem biztos, hogy a legegyszerűbb alak): **4/10**</li><li>*(Szuper! Ez már a legegyszerűbb alak — a tört most “készen van”, mint egy jól megkötött cipőfűző. 👟)*</li></ol>"
+  }
+]
