@@ -1,11 +1,7 @@
-/* VillámEdző: Törtek — senior-grade, no deps
-   - Mobile-first UI
-   - 120 pre-generated, unique tasks per "deck"
-   - Modes: practice/challenge/test/coach
-   - Fraction parser accepts: a/b or w a/b (mixed)
-   - Equivalent answers accepted (e.g., 2/4 == 1/2)
-   - LocalStorage progress, settings
-   - PWA cache via service worker
+/* VillámEdző: Törtek — no deps
+   Update:
+   - Practice mode auto-advances levels: 1 -> 2 -> 3 (persists in localStorage)
+   - Problems expanded to 200
 */
 "use strict";
 
@@ -21,7 +17,7 @@ function showScreen(name){
 }
 
 /* --------------------------- Storage --------------------------- */
-const STORE_KEY = "tortekTrainer.v1";
+const STORE_KEY = "tortekTrainer.v2";
 
 function cryptoSafeSeed(){
   try{
@@ -35,7 +31,10 @@ function cryptoSafeSeed(){
 
 const defaultState = () => ({
   score: 0, streak: 0, bestStreak: 0, solved: 0,
+  // coach/manual level selection:
   settings: { level: 1, sound: true, haptics: true },
+  // practice auto-progression:
+  practiceLevel: 1,
   deck: { seed: cryptoSafeSeed(), usedIds: [], position: 0 }
 });
 
@@ -46,7 +45,11 @@ function loadState(){
     const s = JSON.parse(raw);
     if(!s || typeof s !== "object") return defaultState();
     if(!s.settings) s.settings = defaultState().settings;
+    if(!Number.isFinite(s.practiceLevel)) s.practiceLevel = 1;
     if(!s.deck) s.deck = defaultState().deck;
+    // clamp
+    s.settings.level = Math.min(3, Math.max(1, Number(s.settings.level) || 1));
+    s.practiceLevel = Math.min(3, Math.max(1, Number(s.practiceLevel) || 1));
     return s;
   }catch{ return defaultState(); }
 }
@@ -121,7 +124,7 @@ async function loadProblems(){
   const res=await fetch("data/problems.json",{cache:"no-store"});
   if(!res.ok) throw new Error("Nem sikerült betölteni a feladatokat.");
   Problems=await res.json();
-  if(!Array.isArray(Problems) || Problems.length<20) throw new Error("Hibás feladat-adatbázis.");
+  if(!Array.isArray(Problems) || Problems.length<50) throw new Error("Hibás feladat-adatbázis.");
 }
 
 /* --------------------------- Deck (no repeats) --------------------------- */
@@ -163,38 +166,63 @@ function nextProblem(filterFn){
 }
 
 /* --------------------------- Game session --------------------------- */
-const Game={ mode:null, targetCount:10, timeLeft:60, timerId:null, current:null, index:0, correct:0, wrong:0, bestStreak:0, mistakes:[] };
+const Game={
+  mode:null, targetCount:10, timeLeft:60, timerId:null,
+  current:null, index:0, correct:0, wrong:0, bestStreak:0, mistakes:[],
+  completed:false,
+  activeLevel:1,
+};
+
 function resetGame(){
   Game.mode=null; Game.targetCount=10; Game.timeLeft=60;
   if(Game.timerId) clearInterval(Game.timerId);
-  Game.timerId=null; Game.current=null; Game.index=0; Game.correct=0; Game.wrong=0; Game.bestStreak=0; Game.mistakes=[];
+  Game.timerId=null;
+  Game.current=null; Game.index=0; Game.correct=0; Game.wrong=0; Game.bestStreak=0; Game.mistakes=[];
+  Game.completed=false;
+  Game.activeLevel=1;
 }
+
 function modeLabel(mode){
   switch(mode){
-    case "practice": return `Gyakorlás (Szint ${State.settings.level})`;
+    case "practice": return `Gyakorlás (Szint ${Game.activeLevel})`;
     case "challenge": return "Kihívás (60 mp)";
     case "test": return "Mini-dolgozat (10)";
-    case "coach": return `Tanár-mód (Szint ${State.settings.level})`;
+    case "coach": return `Tanár-mód (Szint ${Game.activeLevel})`;
     default: return "—";
   }
 }
+
 function levelHint(level){
   if(level===1) return "Tipp: azonos nevező? Akkor a nevező marad, a számlálók dolgoznak. 🧮";
   if(level===2) return "Tipp: a nevezők “rokonok” — keresd a közös nevezőt gyorsan! 🪄";
   return "Tipp: K.K.N., átnevezés, művelet, egyszerűsítés… mint egy négyes combo! 🎮";
 }
+
 function problemToText(p){
   const [aN,aD]=p.a, [bN,bD]=p.b, op=p.op==="add"?"+":"−";
   return `${aN}/${aD} ${op} ${bN}/${bD} = ?`;
 }
+
+function currentLevelForMode(mode){
+  if(mode==="practice") return State.practiceLevel;
+  if(mode==="coach") return State.settings.level;
+  return null;
+}
+
 function problemMatchesMode(p){
   if(Game.mode==="test") return true;
   if(Game.mode==="challenge") return p.level<=2;
-  return p.level===State.settings.level;
+  // practice/coach: filtered by activeLevel
+  return p.level===Game.activeLevel;
 }
+
 function startMode(mode){
   resetGame();
   Game.mode=mode;
+
+  const level = currentLevelForMode(mode);
+  Game.activeLevel = level ?? 1;
+
   Game.targetCount=(mode==="test")?10:(mode==="practice"?12:(mode==="coach"?8:9999));
   Game.timeLeft=60;
 
@@ -216,19 +244,28 @@ function startMode(mode){
     },1000);
   }
 }
+
 function loadNextProblem(){
   Game.index+=1;
+
+  // Natural completion (non-challenge)
+  if(Game.mode!=="challenge" && Game.index>Game.targetCount){
+    Game.completed=true;
+    endGame("Kész a kör! 🎉");
+    return;
+  }
+
   const {p, idx}=nextProblem(problemMatchesMode);
   Game.current={p, idx};
 
-  $("#hudIndex").textContent=(Game.mode==="challenge") ? `#${Game.correct+Game.wrong+1}` : `${Math.min(Game.index, Game.targetCount)}/${Game.targetCount}`;
+  $("#hudIndex").textContent=(Game.mode==="challenge") ? `#${Game.correct+Game.wrong+1}` : `${Game.index}/${Game.targetCount}`;
   $("#problemLevel").textContent=`SZINT ${p.level}`;
   $("#problemText").textContent=problemToText(p);
   $("#problemHint").textContent=levelHint(p.level);
 
-  $("#answerInput").value=""; $("#answerInput").focus();
+  $("#hudMode").textContent=modeLabel(Game.mode);
 
-  if(Game.mode!=="challenge" && Game.index>Game.targetCount) endGame("Kész a kör! 🎉");
+  $("#answerInput").value=""; $("#answerInput").focus();
 }
 
 /* --------------------------- Feedback / scoring --------------------------- */
@@ -246,14 +283,14 @@ function playBeep(ok){
   }catch{}
 }
 function haptic(ms=35){ if(State.settings.haptics && "vibrate" in navigator) navigator.vibrate(ms); }
-function setFeedback(kind,msg){
-  const f=$("#feedback"); f.className="feedback "+kind; f.textContent=msg;
-}
+function setFeedback(kind,msg){ const f=$("#feedback"); f.className="feedback "+kind; f.textContent=msg; }
+
 function updateHomeHUD(){
   $("#homeScore").textContent=String(State.score);
   $("#homeStreak").textContent=String(State.streak);
   $("#homeSolved").textContent=String(State.solved);
 }
+
 function markSolved(correct){
   State.solved+=1;
   if(correct){
@@ -273,18 +310,33 @@ function markSolved(correct){
   $("#hudStreak").textContent=String(State.streak);
   updateHomeHUD();
 }
+
 function showExplanation(){
   const p=Game.current?.p; if(!p) return;
   const dlg=$("#dlgExplain");
   $("#explainBody").innerHTML=p.explanation||"<p>Nincs magyarázat.</p>";
   if(typeof dlg.showModal==="function") dlg.showModal();
 }
+
 function escapeHtml(s){
   return String(s).replace(/[&<>"']/g, c => ({ "&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#039;" }[c]));
 }
+
+function maybeAdvancePracticeLevel(){
+  if(Game.mode!=="practice") return;
+  if(!Game.completed) return; // only when finished naturally
+  if(State.practiceLevel < 3){
+    State.practiceLevel += 1;
+    saveState();
+  }
+}
+
 function endGame(title){
   if(Game.timerId) clearInterval(Game.timerId);
   Game.timerId=null;
+
+  // practice level progression (1->2->3) AFTER completion
+  maybeAdvancePracticeLevel();
 
   $("#resScore").textContent=String(State.score);
   $("#resCorrect").textContent=String(Game.correct);
@@ -295,6 +347,10 @@ function endGame(title){
   const acc=total?Math.round((Game.correct/total)*100):0;
 
   let comment=`<b>${title}</b><br>`;
+  if(Game.mode==="practice" && Game.completed){
+    const nxt = State.practiceLevel;
+    comment += `Gyakorlás szint: <b>${Math.min(3, Game.activeLevel)}</b> → következő folytatás: <b>Szint ${nxt}</b>. `;
+  }
   if(total){
     comment += `Pontosság: <b>${acc}%</b>. `;
     comment += (acc>=90) ? "Ez már “dolgozat‑biztos” szint. 😎"
@@ -325,6 +381,7 @@ function endGame(title){
 
 /* --------------------------- Events --------------------------- */
 function wireHome(){ $$(".mode").forEach(btn => btn.addEventListener("click", ()=>startMode(btn.dataset.mode))); }
+
 function wireGame(){
   $("#answerForm").addEventListener("submit", (e)=>{ e.preventDefault(); checkAnswer(); });
   $("#btnExplain").addEventListener("click", ()=>showExplanation());
@@ -334,14 +391,20 @@ function wireGame(){
     if(Game.mode==="coach") showExplanation();
     setTimeout(loadNextProblem,250);
   });
-  $("#btnEnd").addEventListener("click", ()=>endGame("Befejezted. 👍"));
+  $("#btnEnd").addEventListener("click", ()=>{
+    // manual end doesn't advance practice level
+    Game.completed=false;
+    endGame("Befejezted. 👍");
+  });
   $("#btnCloseExplain").addEventListener("click", ()=>$("#dlgExplain").close());
   $("#btnGotIt").addEventListener("click", ()=>$("#dlgExplain").close());
 }
+
 function wireResult(){
   $("#btnPlayAgain").addEventListener("click", ()=>startMode(Game.mode||"practice"));
   $("#btnBackHome").addEventListener("click", ()=>showScreen("home"));
 }
+
 function wireDrawer(){
   const drawer=$("#drawer");
   const open=()=>{ drawer.classList.add("open"); drawer.setAttribute("aria-hidden","false"); };
@@ -352,7 +415,7 @@ function wireDrawer(){
 
   const sync=()=>$$(".seg").forEach(b=>b.classList.toggle("active", Number(b.dataset.level)===Number(State.settings.level)));
   sync();
-  $$(".seg").forEach(b=>b.addEventListener("click", ()=>{ State.settings.level=Number(b.dataset.level); saveState(); sync(); }));
+  $$(".seg").forEach(b=>b.addEventListener("click", ()=>{ State.settings.level=Math.min(3, Math.max(1, Number(b.dataset.level)||1)); saveState(); sync(); }));
 
   $("#toggleSound").checked=!!State.settings.sound;
   $("#toggleHaptics").checked=!!State.settings.haptics;
@@ -360,11 +423,12 @@ function wireDrawer(){
   $("#toggleHaptics").addEventListener("change", e=>{ State.settings.haptics=!!e.target.checked; saveState(); });
 
   $("#btnResetProgress").addEventListener("click", ()=>{
-    if(!confirm("Biztosan törlöd a haladást? (pont, streak, pakli)")) return;
+    if(!confirm("Biztosan törlöd a haladást? (pont, streak, pakli, gyakorlás szint)")) return;
     State=defaultState(); DeckOrder=[]; saveState(); updateHomeHUD();
     alert("Kész! Új lap, új matek. 🧽");
   });
 }
+
 function checkAnswer(){
   const p=Game.current?.p; if(!p) return;
   const input=$("#answerInput").value;

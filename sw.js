@@ -1,5 +1,5 @@
 // Simple PWA cache for offline use (GitHub Pages friendly)
-const CACHE = "tortek-trainer-v1";
+const CACHE = "tortek-trainer-v2";
 const ASSETS = [
   "./",
   "./index.html",

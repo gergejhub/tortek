@@ -35,7 +35,7 @@
         <div class="mode-grid">
           <button class="mode" data-mode="practice">
             <div class="mode-title">Gyakorlás</div>
-            <div class="mode-desc">Szintenként halad, magyarázattal.</div>
+            <div class="mode-desc">Szintenként halad, magyarázattal (1 → 2 → 3).</div>
           </button>
 
           <button class="mode" data-mode="challenge">
@@ -80,7 +80,7 @@
       <div class="card">
         <h2>Mitől „nem ismétlődik”?</h2>
         <p>
-          A feladatok előre összeállított, <b>120 darabos</b> készletből jönnek, és egy körön belül <b>egyet sem kapsz kétszer</b>.
+          A feladatok előre összeállított, <b>200 darabos</b> készletből jönnek, és egy körön belül <b>egyet sem kapsz kétszer</b>.
           Ha elfogynak, a program új „paklit” kever (de akkor is úgy, hogy egy friss kör induljon).
         </p>
         <p class="muted small">Az app offline is működik (PWA): telepíthető kezdőképernyőre.</p>
@@ -181,7 +181,7 @@
         <div id="resComment" class="res-comment"></div>
 
         <div class="btn-row">
-          <button class="btn primary" id="btnPlayAgain">Új kör</button>
+          <button class="btn primary" id="btnPlayAgain">Folytatás</button>
           <button class="btn" id="btnBackHome">Vissza</button>
         </div>
       </div>
@@ -202,13 +202,13 @@
 
       <div class="drawer-body">
         <div class="card tight">
-          <h3>Szint beállítás (Gyakorlás)</h3>
+          <h3>Szint beállítás (Tanár‑mód)</h3>
           <div class="segmented" role="tablist" aria-label="Szint választó">
             <button class="seg" data-level="1">1</button>
             <button class="seg" data-level="2">2</button>
             <button class="seg" data-level="3">3</button>
           </div>
-          <p class="muted small">1: azonos nevező • 2: “könnyű” K.K.N. • 3: vegyes, egyszerűsítéssel</p>
+          <p class="muted small">Gyakorlás módban a szintek automatikusan mennek: 1 → 2 → 3.</p>
         </div>
 
         <div class="card tight">
@@ -226,7 +226,7 @@
         <div class="card tight">
           <h3>Adatok</h3>
           <button id="btnResetProgress" class="btn danger full">Haladás törlése</button>
-          <p class="muted small">Ezzel nullázod a pontot, streaket és a “paklit”.</p>
+          <p class="muted small">Ezzel nullázod a pontot, streaket, és a gyakorlás szintjét is.</p>
         </div>
 
         <div class="card tight">
